@@ -1,10 +1,3 @@
----
-layout: post
-title:  "Class 1"
-date:   2017-12-01 12:12:01 -0600
-categories: unit1
----
-
 Today we dive right in to lay down some of the core, required technical foundations. Stay the course! Understanding these core concepts will make coding more creative and fun. I'll try to keep things interesting. If computer stuff is new to you, avoid the temptation to feel overwhelmed today. You'll find that most of these concepts are very intuitive, and with a little practice, you'll be speaking the language of code in no time at all.
 
 
