@@ -1,6 +1,6 @@
 ## Course schedule
 
-### Unit 1
+### Unit 1: Build an HTML/CSS site from scratch
 
 * [Class 1: W 1/17](https://github.com/smriazati/121-SPRING18/wiki/Unit-1---Class-1)
 * [Class 2: M 1/22](https://github.com/smriazati/121-SPRING18/wiki/Unit-1---Class-2)
@@ -10,7 +10,7 @@
 
 Project 1 due 2/2 @ 8am
 
-### Unit 2
+### Unit 2: Use Wordpress to build an online portfolio
 
 * Class 1: M 2/5
 * Class 2: W 2/7
@@ -19,7 +19,7 @@ Project 1 due 2/2 @ 8am
 
 Project 2 due 2/16 @ 8am
 
-### Unit 3
+### Unit 3: Design an infographic using Adobe Illustrator
 
 * Class 1: M 2/19
 * Class 2: W 2/21
