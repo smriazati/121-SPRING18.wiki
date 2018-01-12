@@ -7,8 +7,6 @@ Today we dive right in to lay down some of the core, required technical foundati
 
 Review the slides above for an introduction to web concepts and terminology.
 
-What's next? Now that we understand more about how content moves around on the interent, let's make some content of our own. The first time you publish something online, developers call this a "[Hello world](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)."
-
 In order to make our own personal websites, we need to buy an address online (a domain name) and some server space to hold our website files.
 
 ## Activity: Purchase domain and hosting from Godaddy
@@ -36,7 +34,8 @@ Congrats! We have accomplished the first step. We are now the product holders of
 
 ## Activity: Using the File Manager to publish our Hello World
 
-This activity will require you to write 1 line of HTML, and publish it to the web. Hello world! 
+What's next? Now that we understand more about how content moves around on the internet, and we are proud owners of a domain name and hosting space, let's make some content of our own. The first time you publish something online, developers call this a "[Hello world](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)."
+
 
 ### Make a local site
 1. Open Text Edit (Mac) or Notepad (PC).
