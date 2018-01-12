@@ -16,7 +16,13 @@ This means that you must come to each class with your homework complete, softwar
 
 Additionally, you must challenge yourself beyond the project requirements if you want to get an A in this class. A-level projects will reflect creative, critical thinking about design, semantics, coding and storytelling, and should incorporate concepts beyond what is spelled out in each lecture. 
 
-## Asking questions
+## Staying caught up
+
+Each unit concludes with a summary. Refer frequently to these summaries and make sure that you understand each concept listed. If not, seek additional information through independent research, asking questions in class, and attending office hours.
+
+Attendance and participation are the #1 way that you can ensure that you will stay on track and on pace in this course. 
+
+## Asking questions & troubleshooting
 
 This course will require you to **learn how to learn**. It is not possible to cover every detail of web/graphic design in our class meetings, nor should it be!  It is your responsibility to research answers to your own questions. You should adopt the following methodology to troubleshooting your projects in this course: 
 
