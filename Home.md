@@ -18,9 +18,10 @@ Additionally, you must challenge yourself beyond the project requirements if you
 
 ## Asking questions
 
-This course will require you to **learn how to learn**. It is not possible to cover every detail of web/graphic design in our class meetings, nor should it be. It is your responsibility to research answers to your own questions, and to take a methodical approach to troubleshooting your projects. Here is one suggested methodology:
+This course will require you to **learn how to learn**. It is not possible to cover every detail of web/graphic design in our class meetings, nor should it be!  It is your responsibility to research answers to your own questions. You should adopt the following methodology to troubleshooting your projects in this course: 
 
 Your site isn't working. What to do? Panic? No! Take a deep breath. You can fix this.
+
 1. Identify the problem, and write it down in one sentence. For example, my picture isn't showing up on my live site, but I see it on my local version. 
 2. Refer back to class lectures and to your notes. Identify some of the likely causes of your problem. 
 * Could it be a typo or formatting error in your code? If so, check the color highlighting in Atom to see if anything looks off. 
