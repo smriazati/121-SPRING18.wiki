@@ -1,7 +1,31 @@
-## Deadlines:
+## Course schedule
 
-* **Project 1**: Due 2/2 at 8 AM
-* **Project 2**: Due 2/16 at 8 AM
-* **Project 3**: Due 3/2 at 8 AM
+### Unit 1
+
+* Class 1: W 1/17
+* Class 2: M 1/22
+* Class 3: W 1/24
+* Class 4: M 1/29 **Story ideas are due today**
+* Class 5: W 1/31
+
+Project 1 due 2/2 @ 8am
+
+### Unit 2
+
+* Class 1: M 2/5
+* Class 2: W 2/7
+* Class 3: M 2/12
+* Class 4: W 2/14
+
+Project 2 due 2/16 @ 8am
+
+### Unit 3
+
+* Class 1: M 2/19
+* Class 2: W 2/21
+* Class 3: M 2/26
+* Class 4: W 2/28
+
+Project 3 due 3/2 @ 8am
 
 **Classes switch on Monday, 3/5**
