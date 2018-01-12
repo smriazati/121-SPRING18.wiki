@@ -35,6 +35,7 @@ Project 2 due 2/16 @ 8am
 * Class 2: W 2/21
 * Class 3: M 2/26
 * Class 4: W 2/28
+
 Project 3 due 3/2 @ 8am
 
 ## How to succeed in this course
