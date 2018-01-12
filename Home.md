@@ -1,0 +1,1 @@
+Welcome to the course wiki for MEJO 121. Refer to this page for class outlines, templates, how-to guides and more. 
