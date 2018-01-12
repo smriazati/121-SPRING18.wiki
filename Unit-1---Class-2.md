@@ -29,12 +29,11 @@ A question: What is the difference between:
 * [Document B](https://drive.google.com/open?id=19DkDqPuucIr-3ASclmPU210rr8d4Y4im)
 
 Unstructured content:
-
-<img src="../../../../assets/images/unit1-unstructured.png" alt="unstructured">
+<img src="https://github.com/smriazati/121-SPRING18/blob/master/images/unit1-unstructured.png?raw=true" alt="unstructured">
 
 Structured content: 
 
-<img src="../../../../assets/images/unit1-structured.png" alt="structured">
+<img src="https://github.com/smriazati/121-SPRING18/blob/master/images/unit1-structured.png?raw=true" alt="structured">
 
 **HTML**, or hypertext markup lanugage, allows us to give structure to our documents. That's the *markup* part of its name means. Another imporant part of the name is *hypertext*. Hypertext means that we can create *hyperlinks*, or connect two files together. Nowadays, we just call them links. Links are the very foundation of the web! 
 
