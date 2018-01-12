@@ -2,42 +2,6 @@
 
 This site is a living document and reference for our in-class demos and lectures. We will use this site in class to follow along in demos, and you can refer back to the site after class to remember what we did. **Avoid the temptation to work ahead, as future unit lesson plans may change.**
 
-## Course summary
-
-* Unit 1: Build an HTML/CSS site from scratch
-* Unit 2: Use Wordpress to build an online portfolio
-* Unit 3: Design an infographic using Adobe Illustrator
-
-## Course schedule
-
-### Unit 1
-
-* Class 1: W 1/17
-* Class 2: M 1/22
-* Class 3: W 1/24
-* Class 4: M 1/29 **Story ideas are due today**
-* Class 5: W 1/31
-
-Project 1 due 2/2 @ 8am
-
-### Unit 2
-
-* Class 1: M 2/5
-* Class 2: W 2/7
-* Class 3: M 2/12
-* Class 4: W 2/14
-
-Project 2 due 2/16 @ 8am
-
-### Unit 3
-
-* Class 1: M 2/19
-* Class 2: W 2/21
-* Class 3: M 2/26
-* Class 4: W 2/28
-
-Project 3 due 3/2 @ 8am
-
 ## How to succeed in this course
 
 We will follow a very fast pace in this course. Our goal is to do a hands-on demo or activity in every class period, but our time together in each class is very short. 
