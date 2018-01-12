@@ -7,8 +7,6 @@
 
 ## Review: Semantic HTML
 
-<iframe src="https://giphy.com/embed/F56gZEYFIhfI4" width="480" height="390" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/amy-schumer-trainwreck-brie-larson-F56gZEYFIhfI4">via GIPHY</a></p>
-
 We can use HTML tags to add meaning to our content. You could think of this like the metadata of a photo you take on your cell phone. Besides the content of the image, additional information makes this file more useful: its timestamp (to display it chronologically), its location (geotags!), camera type, exposure settings, etc. All of this makes our content even more useful! 
 
 With HTML, we do the same thing, except instead of making *images* meaningful, we will adding meaning through *text*. 
