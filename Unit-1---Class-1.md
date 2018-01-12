@@ -27,7 +27,7 @@ If text instructions aren't your thing, here is a [video demo](https://www.youtu
 6. Pick your free domain name
 7. Change all cart options back to 12 months
 8. Add "Private registration" to your purchase. This will protect your address and phone number from appearing in public databases.
-9. Use this coupon code: **CODEHERE**.
+9. Use this coupon code: **cjcrmn1hos**.
 10. Make your purchase.
 11. Check your email for confirmations, and follow instructiosn there to set up your hosting account.
 12. In your browser, navigate to the domain name you purchased. You should see a GoDaddy landing page if you did everything correctly!
