@@ -104,7 +104,7 @@ In this activity, we will keep working on the bio site from last class, but we w
 
 2. This code contains a line for an image tag on Line 37. This image tag is looking for a file called roy.jpg, in the same folder as the index.html file (**class3**). We need to grab the image named roy.jpg and place it into our **class3** folder. Right click to download this image, and save it in your **class3** folder. 
 
-<img src="https://github.com/smriazati/121-SPRING18/blob/master/images/roy.png?raw=true">. 
+<img src="https://github.com/smriazati/121-SPRING18/blob/master/images/roy.jpg?raw=true">. 
 
 3. In Chrome, refresh your page and check your progress. What do you see? 
 4. Back in Atom, in our index.html file on line 13, there is something missing. We need to "plug in" that new stylesheet file we made earlier. **Change the "href" to say "style.css"**. Click save.
