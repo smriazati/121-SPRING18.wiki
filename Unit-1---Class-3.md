@@ -181,7 +181,7 @@ In this activity, we will keep working on the bio site from last class, but we w
 			width: 47%;
 		}
 
-6. Check out your progress in Chrome, and refresh the page. What do you see? [Something like this?](https://github.com/smriazati/121-SPRING18/blob/master/templates/class3/index.html)
+6. Check out your progress in Chrome, and refresh the page. What do you see? [Something like this?](https://github.com/smriazati/121-SPRING18/blob/master/images/class3-finished.png?raw=true)
 
 
 
