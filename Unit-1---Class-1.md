@@ -58,7 +58,7 @@ Use the File Manager to publish your Hello World index.html file to your new URL
 
 What is a local site? This is the site that you are primarily working on in development, and it only exists on your computer's hard drive. This means the files for your site exist *only* on your computer, and they are not yet online for the whole WWW to see and view.
 
-<img src="../../../../assets/images/local.png" />
+<img src="https://github.com/smriazati/121-SPRING18/tree/master/imageslocal.png" />
 
 When you're developing, check out the URL bar in your browser. It probably starts out with something like "C:/..." of "file:///" etc. This means that this is the **local** version of your site. This site is **not** online.
 
