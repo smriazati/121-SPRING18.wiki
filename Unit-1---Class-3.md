@@ -3,36 +3,61 @@
 1. Work on a well-organized project on local machine. All project files should be contained in one folder.
 2. Test local version in a web browser by using Chrome > File > Open > index.html.
 3. At key junctures, or at the end of each work session, use the File Manager to put your latest site online. 
-4. Test online version in browser via yourname.com. Make sure everything behaves as expected. 
+4. Test the online version of your site frequently, and on other devices besides your laptop. Make sure everything behaves as expected across devices. 
 
 ## Review: Semantic HTML
 
-We can use HTML tags to add meaning to our content. You could think of this like the metadata of a photo you take on your cell phone. Besides the content of the image, additional information makes this file more useful: its timestamp (to display it chronologically), its location (geotags!), camera type, exposure settings, etc. All of this makes our content even more useful! 
+We can use HTML tags to add additional layers of meaningful information to our content. For example, consider the metadata of a photo you take on your cell phone. Besides the content of the image, additional information about the file is useful, i.e. its timestamp (to display it chronologically), its location (geotags!), camera type, exposure settings, etc.  With semantic HTML tags, we can use HTML to structure our content meaningful.
 
-With HTML, we do the same thing, except instead of making *images* meaningful, we will adding meaning through *text*. 
+Discuss the role of structure of the page rendered in this image. 
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/semantics.png?raw=true" width="600px" />
 
-Writing HTML has another benefit too - it allows us to write CSS style rules ( to specify the design of this content (layout and appearance). Read more about [semantic HTML here](https://en.wikipedia.org/wiki/Semantic_HTML).
-
-> CSS is for design: layout and appearance.
+Writing HTML has another benefit too - it allows us to write CSS style rules ( to specify the design of this content (layout and appearance). 
 
 > HTML is for content: structure and meaning.
 
+> CSS is for design: layout and appearance.
+
+Read more about [semantic HTML here](https://en.wikipedia.org/wiki/Semantic_HTML).
 
 
 ## Lecture: Intro to CSS and Selectors
 
 [Intro to CSS and Selectors](https://docs.google.com/presentation/d/1gIhAtkGPkC18UGFVA3InYKhzpNbkLbdHOQ7OlvTqfqs/edit?usp=sharing)
 
-Review the slides above. We can use CSS to select general HTML elements (like all of our <p> tags), or we can add attributes, lik classes, to our HTML elements to make more specific selections. Then we can use CSS syntax to assign rules and values to specific elements.
+Review the slides above. 
 
-For example, here is a general rule to make the font family of the entire site to Helvetica, with Arial as a backup.
+There are many kinds of **CSS selectors**, but they all do the same thing: they allow us to use the language of CSS to assign rules and values to HTML elements. Let's start off by talking about two of the most common ways to do CSS selectors:
 
-	body {
+1. We can select general HTML elements en masse, i.e. all of our `<p>` tags,
+
+    	// This code will change the font and font size for every paragraph tag in your page
+        p {
 		font-family: Helvetica, Arial, sans-serif;
 		font-size: 16px;
 	}
+
+2. We can select specific HTML elements by naming them, i.e. adding a class or ID attribute in the HTML, and calling that class or ID in our CSS selector
+
+First, we would add a **class** attribute to our HTML element. 
+        <p class="biography">Here is a little bit of information about me.</p>
+
+Then, in the CSS, you can construct a class selector using the "."
+
+        .biography {
+		font-family: Helvetica, Arial, sans-serif;
+		font-size: 16px;
+	}
+
+By the way, this does the exact same thing - but more *specifically*:
+ 
+        p.biography {
+		font-family: Helvetica, Arial, sans-serif;
+		font-size: 16px;
+	}
+
+Read more about [adding classes to your HTML elements here](https://www.w3schools.com/html/html_classes.asp). 
 
 ## Activity: Adding CSS to Roy bio site
 
