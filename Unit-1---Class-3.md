@@ -59,9 +59,9 @@ By the way, this does the exact same thing - but more *specifically*:
 
 Read more about [adding classes to your HTML elements here](https://www.w3schools.com/html/html_classes.asp). 
 
-## Activity: Adding CSS to Roy bio site
+## Activity: A new Roy bio site, with CSS
 
-In this activity, we will keep working on the bio site from last class, but we will start over with a new HTML template. 
+In this activity, we will build a *new* version of the Roy bio site from last class. Let's start with a new HTML page. I will provide starter code that is more structured, and thus easier to apply CSS.
 
 ### Setting up our development environment
 
@@ -241,7 +241,7 @@ Review and upload
 
 Get started on Project 1
 
-* Project 1 asks you to create your biography site, with an image, custom CSS and additional HTML elements. You can produce Project 1 by rebuilding an HTML program from scratch, or pulling pieces from the sites we've made in class. Stay on track with the class and start working on your project now.
+* Project 1 asks you to create your biography site, with an image, custom CSS and additional HTML elements. You can produce Project 1 by rebuilding an HTML program from scratch, or pulling pieces from the sites we've made in class. Note that to receive an A on this project, you should not literally copy any of the provided code in class, but should use it as a starting point for your own work. 
 
 Check in with me
 
