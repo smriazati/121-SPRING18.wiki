@@ -32,10 +32,10 @@ There are many kinds of **CSS selectors**, but they all do the same thing: they 
 
 1. We can select general HTML elements en masse, i.e. all of our `<p>` tags. For example, this code will change the font and font size for every paragraph tag in your page:
 
-    	p {
-	    	font-family: Helvetica, Arial, sans-serif;
+	p {
+		font-family: Helvetica, Arial, sans-serif;
 		font-size: 16px; 
-    	}
+	}
 
 2. We can select specific HTML elements by naming them, i.e. adding a class or ID attribute in the HTML, and calling that class or ID in our CSS selector
 
@@ -45,14 +45,14 @@ First, we would add a **class** attribute to our HTML element.
 
 Then, in the CSS, you can construct a class selector using the "."
 
-        .biography {
+	.biography {
 		font-family: Helvetica, Arial, sans-serif;
 		font-size: 16px;
 	}
 
 By the way, this does the exact same thing - but more *specifically*:
  
-        p.biography {
+ 	p.biography {
 		font-family: Helvetica, Arial, sans-serif;
 		font-size: 16px;
 	}
