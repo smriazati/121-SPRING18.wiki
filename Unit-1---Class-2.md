@@ -94,7 +94,7 @@ Follow these instructions to build our first complete HTML page.
 		</header>
 
 6. This is a good time to *save your file*. Practice saving using the keyboard shortcut command + S (control + S on PC)
-7. Go back to Chrome and refresh your page. Now what do you see?
+7. Go back to Chrome and refresh your page. Now what do you see? What changed? How has the content of the page changed? What meaning does the `<header>` tag and its contents give to the page? For example, how would structured header information help out a search enginge? 
 8. Back in Atom, paste the following code underneath your closing `</header>` tag.
 
 		<section>
@@ -169,7 +169,7 @@ Follow these instructions to build our first complete HTML page.
 ## Summary
 * Digital organization = good habits for life!
 * How to use a code editor to build an HTML page from scratch
-* Practice placing this HTML page into domain
+* **Local vs. online:** Practice uploading website files into online hosting space using File Manager
 
 
 ## Homework
@@ -181,6 +181,7 @@ Finish today's lesson
 
 More HTML
 
+* Read this article about [Semantic HTML](https://internetingishard.com/html-and-css/semantic-html)
 * Finish HTML intro on Code Academy. Review the articles assigned in last class.
 * If you are feeling behind on HTML, refer to relevant videos in the Lynda.com HTML Essential Training videos. 
 
