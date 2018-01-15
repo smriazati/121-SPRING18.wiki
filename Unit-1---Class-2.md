@@ -87,10 +87,11 @@ Follow these instructions to build our first complete HTML page.
 
 4. Use the Chrome browser to open your index.html file and check your progress locally. What do you see?
 5. Back in Atom, immediately after the opening `<body>` tag, paste this header content. 
-			<header>
-				<h1>About Roy Williams</h1>
-				<h2>Get to know a little bit about Roy</h2>
-			</header>
+		
+		<header>
+			<h1>About Roy Williams</h1>
+			<h2>Get to know a little bit about Roy</h2>
+		</header>
 
 6. This is a good time to *save your file*. Practice saving using the keyboard shortcut command + S (control + S on PC)
 7. Go back to Chrome and refresh your page. Now what do you see?
