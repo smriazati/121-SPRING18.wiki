@@ -59,24 +59,28 @@ By the way, this does the exact same thing - but more *specifically*:
 
 Read more about [adding classes to your HTML elements here](https://www.w3schools.com/html/html_classes.asp). 
 
-## Activity: A new Roy bio site, with CSS
+## Activity: A new Roy bio site with CSS
 
 In this activity, we will build a *new* version of the Roy bio site from last class. Let's start with a new HTML page. I will provide starter code that is more structured, and thus easier to apply CSS.
+
+At this juncture, it becomes extremely important to maintain the digital organization principles we learned in last class. We are now going to build websites that required **multiple files**. All of the files for each website must live within one self-contained project folder. Follow these instructions carefully to set up the right development environment.
 
 ### Setting up our development environment
 
 1. Make a **class3** folder in your **unit1** folder.
 2. Open Atom, and create a new file and save it as **index.html**. Make sure to save it in the **class3** folder, and don't replace your work from last class!
-3. Now, close the tab that says index.html. We are going to reopen the *project folder*.
-4. In the Atom menu, go to File > Add Project Folder. Navigate to **class3** and open the *entire* folder - not a specific file. You should see a sidebar with all the files inside class3 (right now, there is only 1).
-4. Now that we have our *project folder* open, let's add another new file: our stylesheet. In the Atom menu, go to File > New File.
-5. Save this new file as **style.css**.
-6. You should now see two files in the sidebar of your Atom. Yay! 
-7. In Chrome, go to File > Open and open the **class3** index.html file.
+3. In Atom, you should see that you have a tab open, and this tab is called "index.html". Close this tab.  We are going to reopen this file via the *project folder*.
+4. In the Atom main menu, go to File > Add Project Folder. Navigate to **class3** and open the *entire* folder - not a specific file. 
+5. If you opened the project folder correctly, you should see now see that Atom has a sidebar with all the files inside class3 (right now, there is only 1).
+6. Now that we have our *project folder* open, let's practice adding another new file: our stylesheet. In the Atom menu, create a new file by going to File > New File.
+7. Save this new file as **style.css**.
+8. Look at the sidebar. You should now see two files. Yay! 
+9. In Chrome, go to File > Open and open the index.html file you just made.
+10. Congrats! You have now created the skeleton for the new Roy bio site, and set up your development environment. 
 
 ### Adding an image and plug in our stylesheet
 
-1. [Our HTML file is empty. Copy this HTML code into your empty file. This code includes additional structural tags that will work with the stylesheet. Save the file. 
+1. Our index.html file is empty. Copy this HTML code into your empty file. **Note:** this code is different than what we wrote in the last class! This code includes additional structural tags that will work with the stylesheet. **Save the changes you just made to the index.html file by using the keyboard shortcut. 
 
 		<!DOCTYPE html>
 		<html>
@@ -127,13 +131,14 @@ In this activity, we will build a *new* version of the Roy bio site from last cl
 		</html>
 
 
-2. This code contains a line for an image tag on Line 37. This image tag is looking for a file called roy.jpg, in the same folder as the index.html file (**class3**). We need to grab the image named roy.jpg and place it into our **class3** folder. Right click to download this image, and save it in your **class3** folder. 
+2. This code contains a line for an image tag on Line 37. Based on the file path inside the "src" attribute, we can tell that this image tag is looking for a file called roy.jpg, and this file should live in the same folder as the index.html file (**class3**). Currently, we don't have any images in our project folder. We need to grab the image named roy.jpg and place it into our **class3** folder. Right click to download this image, and save it in your **class3** folder. 
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/roy.jpg?raw=true">. 
 
 3. In Chrome, refresh your page and check your progress. What do you see? 
-4. Back in Atom, in our index.html file on line 13, there is something missing. We need to "plug in" that new stylesheet file we made earlier. **Change the "href" to say "style.css"**. Click save.
-5. If you checked out Chrome, nothing has changed. That's because we plugged in the stylesheet, but there are no rules inside our styleet to change layout or appearance. Let's change that! In the Atom sidebar, double click the **style.css** file to open it. Copy/paste this code into your style.css file, and save the file.
+4. Back in Atom, in our index.html file on line 13, there is something missing. We need to "plug in" that new stylesheet file we made earlier. Change the "href" to say "style.css". 
+5. Save the changes you just made to style.css, and check out how your site has changed in Chrome. What happened? 
+6. Nothing has changed! Why not? While we have now plugged in a stylesheet to our index.html file, our stylesheet does not contain any CSS rules. Let's change that! Using the Atom sidebar, double click the **style.css** file to open it. Copy/paste the following code into your style.css file, and save the file.
 
 		@import url('https://fonts.googleapis.com/css?family=Open+Sans|Roboto');
 
@@ -213,8 +218,6 @@ In this activity, we will build a *new* version of the Roy bio site from last cl
 
 ### Adding in typography & color rules
 
-If you miss the class demo, or if you would like a refresher watch this video: [Sarah Demo: CSS for Type](https://www.youtube.com/watch?v=ql8tC7eQmHg) This video tutorial refers to a different (MEJO187 Project) and uses a different code editor, but should serve as a good refresher.
-
 In class, we will do these demos and additional class suggestions as a demo in class.
 
 1. Add a Google font
@@ -222,6 +225,11 @@ In class, we will do these demos and additional class suggestions as a demo in c
 3. Change the color of all links.
 4. Class ideas! (Make buttons. More fun with links. Color scheme tools.)
 
+Watch this video to review what we cover in class: 
+
+[Sarah Demo: CSS for Type](https://www.youtube.com/watch?v=ql8tC7eQmHg)*
+
+**Note:** This video tutorial refers to a different project from a different course, and does not use Atom as the code editor. However, the workflow and principles remain the same. 
 
 ## Summary
 
@@ -229,7 +237,6 @@ In class, we will do these demos and additional class suggestions as a demo in c
 * Adding classes to HTML
 * Intro to CSS
 * Understanding CSS selectors, and writing a few
-* Inspect element
 * CSS rules for typography and color
 
 ## Homework
@@ -238,6 +245,10 @@ Review and upload
 
 * Review the code in the provided CSS today and make sure you understand the impact of each rule. Change the rule values and experiment with making your own design changes.
 * Upload the site we made today from your local machine onto your hosting, using File Manager. Note: we made a site with 3 files today (html, css, jpg). To place your new site online, you must upload *all 3 files* with your File Manager. Running into issues? Make sure you spelled all of the file names correctly, you saved all of yoru files, and uploaded the correct versions to your hosting account. Try using the keyboard shortcut command + shift + R (control instead of command on PC) to "hard reload" the page.
+
+Introduction to Chrome's Inspect Element Tool
+
+* Review this [video tutorial](https://www.youtube.com/watch?v=9oYhq84ZqaE) and accompanying [text tutorial](http://www.wpbeginner.com/wp-tutorials/basics-of-inspect-element-with-your-wordpress-site/) to learn about Chrome's Inspect Element tool. Note that these tutorials focus on how to use IE for editing Wordpress templates (we'll get there in unit 2), not sites that are built from scratch using HTML and CSS. However, the workflow principles remain relevant, and this is a good head start on building design skills for project 2.
 
 Get started on Project 1
 
