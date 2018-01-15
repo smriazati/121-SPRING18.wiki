@@ -30,18 +30,18 @@ Review the slides above.
 
 There are many kinds of **CSS selectors**, but they all do the same thing: they allow us to use the language of CSS to assign rules and values to HTML elements. Let's start off by talking about two of the most common ways to do CSS selectors:
 
-1. We can select general HTML elements en masse, i.e. all of our `<p>` tags,
+1. We can select general HTML elements en masse, i.e. all of our `<p>` tags. For example, this code will change the font and font size for every paragraph tag in your page:
 
-    	// This code will change the font and font size for every paragraph tag in your page
-        p {
-		font-family: Helvetica, Arial, sans-serif;
-		font-size: 16px;
-	}
+    	p {
+	    	font-family: Helvetica, Arial, sans-serif;
+		font-size: 16px; 
+    	}
 
 2. We can select specific HTML elements by naming them, i.e. adding a class or ID attribute in the HTML, and calling that class or ID in our CSS selector
 
 First, we would add a **class** attribute to our HTML element. 
-        <p class="biography">Here is a little bit of information about me.</p>
+
+	<p class="biography">Here is a little bit of information about me.</p>
 
 Then, in the CSS, you can construct a class selector using the "."
 
