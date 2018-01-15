@@ -177,12 +177,12 @@ Follow these instructions to build our first complete HTML page.
 Finish today's lesson
 
 * Use the File Manager to upload your new bio site about Roy
-* Add more content and HTML tags to the page we were working on today.  Try adding a bulleted list, some subheadlines and additional links.
+* Add more content and HTML tags to the page we were working on today.  Try adding a bulleted list, some sub-headlines and additional links. Independently research more information about HTML, and practice using search engines to look up reference information about HTML tags and syntax rules. 
 
-
-Catch up on HTML
+More HTML
 
 * Finish HTML intro on Code Academy. Review the articles assigned in last class.
+* If you are feeling behind on HTML, refer to relevant videos in the Lynda.com HTML Essential Training videos. 
 
 Introduction to CSS
 
