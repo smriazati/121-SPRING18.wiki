@@ -30,12 +30,13 @@ If text instructions aren't your thing, here is a [video demo](https://www.youtu
 11. Check your email for confirmations, and follow instructiosn there to set up your hosting account.
 12. In your browser, navigate to the domain name you purchased. You should see a GoDaddy landing page if you did everything correctly!
 
-Congrats! We have accomplished the first step. We are now the product holders of a one-year long lease on some prime online real estate. Let's build something on our new property.
+Congrats! We have accomplished the first step. We are now the proud renters of some prime online real estate, and it's ours to do pretty much whatever we want with it. Let's build something! 
 
 ## Activity: Using the File Manager to publish our Hello World
 
-What's next? Now that we understand more about how content moves around on the internet, and we are proud owners of a domain name and hosting space, let's make some content of our own. The first time you publish something online, developers call this a "[Hello world](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)."
+We've accomplished two big things. We now understand more about how content moves around on the internet, and we are proud owners of a domain name and hosting space. It's time to publish some content of our own. When you publish something online for the first time, developers call this a "[Hello world](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)." 
 
+![hello world](https://emojipedia-us.s3.amazonaws.com/thumbs/160/facebook/65/waving-hand-sign_1f44b.png)
 
 ### Make a local site
 1. Open Text Edit (Mac) or Notepad (PC).
@@ -43,40 +44,42 @@ What's next? Now that we understand more about how content moves around on the i
 
 		<h1>Hello world!</h1>
 3. Save the file to your desktop. Name it **index.html**.
-4. Open up Chrome browser.
-5. Go to File > Open. Open the index.html file you just created.
-6. Voila! This is the local version of your first website. More details on "Local" vs. "Online" sites below.
+4. Open up the Chrome browser. If you don't have Chrome, use whatever browser you have for now, and download Chrome before next class.
+5. Go to File > Open. Find the the index.html file you just created, select it, and click Open.
+6. Voila! This is the **local** version of your first website. Our next step is to publish our local file online but uploading it to our server space. 
+
+### Publish local site online using the Godaddy File Manager
+
+[How to use Godaddy File Manager](https://docs.google.com/presentation/d/1lIUN8R-Ib3sO588mgmlyueTpEfAcQqJuBO-xg6_fEEs/edit?usp=sharing)
+
+Review the slides above to use the File Manager to publish your Hello World file online. Go to the URL that you purchased, and check that you can see your Hello World statement there. 
+
+On Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
 
 
-### Publish local site online using the GoDaddy File Manager
 
-Use the File Manager to publish your Hello World index.html file to your new URL. [Follow the instructions here.](https://docs.google.com/presentation/d/1lIUN8R-Ib3sO588mgmlyueTpEfAcQqJuBO-xg6_fEEs/edit?usp=sharing)
 
 
 ## Review: Difference between local & online
 
-What is a local site? This is the site that you are primarily working on in development, and it only exists on your computer's hard drive. This means the files for your site exist *only* on your computer, and they are not yet online for the whole WWW to see and view.
+What is a local site? This is the site that you are primarily working on while you are coding, or "in development", and it only exists on your computer's hard drive. This means the files for your site exist *only* on your computer, and they are not yet online for the whole WWW to see.
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/local.png?raw=true" />
 
-When you're developing, check out the URL bar in your browser. It probably starts out with something like "C:/..." of "file:///" etc. This means that this is the **local** version of your site. This site is **not** online.
+When you're coding, keep an eye on the URL bar in your browser:
 
+* If the URL starts out with something like "C:/..." of "file:///", this means that this is the **local** version of your site. Most of the time, you will be in local development, working on your code files on your own computer. 
+* If it starts with "http://" or "https://", you are looking at the online version of the site. This is the site that I will see when I grade your work! 
 
-> **Local:** Primary way to develop a site, files exist only on developer's machine
+**More on what local means:** Only you can see your local files, because they only live on your personal hard drive. You need to put *every* file you create for a website on to your server space, and in this class, we will use File Manager to upload files to our servers. 
 
-> **Online:** Files have been uploaded to the server using File Manager or an FTP application
-
-> **If the URL bar doesn't start with "http://", then you are working on the local site.**
-
-This is important to understand! Only you can see your local files. You need to put *every* file you create for a website on to your server space. For that, we need to use the File Manager. [Remember how users use HTTP requests to servers in order to view the files that make up a website](https://docs.google.com/presentation/d/1da0eUi7AmWewQZqsiptDO29KaDR8FiKIRxBgVDVr398/edit?usp=sharing)? In order to publish our websites, we need to move the files that we made off of our computers onto our hosting account, using the File Manager application.
-
-So, what?
+Here are a few key things to remember about the difference between local and online sites: 
 
 * **You need to upload your web files to your hosting using File Manager in order for me to see your assignments and grade them**
-* Each time you make a change to your local file, you need to *upload it again* in order to see it through yourname.com URL. This means that in development, you may replace a file several times.
-* If you don't see your changes, try using the keyboard shortcut command + shift + r (control + shift + r on PC) to "hard reload" the page.
+* Each time you make a change to your local file, you need to *upload it again* in order to see it online through the WWW. This means that while you are in, you will frequently be replacing outdated versions of your files using File Manager. 
 * This process will be much less confusing if you keep your files organized by version will help you avoid costly mistakes.
 
+> If you don't see your changes, try using the keyboard shortcut **command + shift + r** (control + shift + r on PC) to "hard reload" the page.
 
 ## Summary
 
@@ -87,16 +90,18 @@ So, what?
 
 ## Homework
 
-Install software and confirm domain purchase:
-
+Confirm domain purchase
 * Add your domain name to the class site document (in Sakai > Resources). I should be able to click through these links and see a "Hello World" from each of you!
+
+Install software
+
 * We are not actually going to use Text Edit / Notepad to build websites like we did in class today. We will use a code editor (also called Integrated Development Environment or IDE) called Atom. Install [Atom](atom.io) on your computer.
 * Get acquainted with the interface of a Code Editor. Watch the [introduction to Atom video](https://www.youtube.com/watch?v=8DBkNZrDBpE&feature=youtu.be).
-* Practice using Atom. Use Atom to open the index.html file we made in class. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager.
+* Make sure you have Chrome installed on your computer, and that you have used Chrome to log in to your Godaddy File Manager at least one time before class. Going forward, you should use only Chrome for this class, and make sure you have all of your account passwords handy. 
 
 Get started on HTML: 
-
-* Do the HTML Basics lesson from CodeAcademy. Complete all sections in the HTML Basics section, from 1. Why Learn HTML through 13. Images and Links. You can create an account to save your progress, or you can do them in one batch as a guest.
+* Practice using Atom. Use Atom to open the index.html file we made in class. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager.
+* Complete the HTML Basics lesson from CodeAcademy. Complete all sections in the HTML Basics section, from 1. Why Learn HTML through 13. Images and Links. You can create an account to save your progress, or you can do them in one batch as a guest.
 * Read these articles: "[Getting started with HTML
 ](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)" & "[HTML text fundamentals
 ](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals)"
