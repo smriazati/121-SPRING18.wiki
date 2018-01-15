@@ -2,65 +2,66 @@
 
 <img src="http://womenwriteaboutcomics.com/wp-content/uploads/2015/08/55501097.jpg" width="300px" />
 
-Are you a digitally organized person? Be honest with yourself. It's ok if you're not! Maybe you've gone years saving files to your Desktop and everything has mostly gone ok. Unfortunatley, in the world of digital storytelling, digital organization is a **key** ingredient for success. Actually, in any career path you choose, digital organization is a solid professional skill guaranteed to impress any future supervisor.  The good thing is, it's not hard to be digitally organized! It requires a bit of planning, and a few key rules:
+Are you a digitally organized person? Be honest with yourself. It's ok if you're not! Maybe you've gone years saving files to your Desktop and everything has mostly gone ok for you. That's great. Unfortunately, in the world of digital storytelling, digital *organization* is a **key** ingredient for success. Actually, in any career path you choose, digital organization is a solid professional skill guaranteed to impress any future supervisor.  The good thing is, it's not hard to be digitally organized! It requires only a bit of planning, and adherence to few key rules:
 
-1. Save projects info folders
-2. Write good names for your folders
-3. Establish a versioning system
-3. Back up your files frequently
+1. Self-contained project folders, i.e. all assets for a project are saved into one parent project folder. 
+2. Name your folders and files meaningfully
+3. Establish a versioning system in your file names
+3. Back up your files **frequently**
 
 Let's take a moment to organize ourselves. File names below are suggested, and you may rename based on your own naming preferences. However, your HTML file should always be called "index.html" (more on that later) and [you should avoid using spaces and uppercase characters in folder and file names](https://softwareengineering.stackexchange.com/questions/355908/should-i-avoid-using-spaces-in-my-filenames/355916).
 
-1. Create a folder for the class called **mejo121**.
-2. Create a folder for unit 1 named **unit1**
-3. Create a folder for class 1 named **class1**.
-4. Move your index.html file from our first class into the **class1** folder.
-5. Go ahead and make a **class2** folder. This should live right next to class1, inside our unit1 folder. So organized!
+1. Go to where you usually save files for your classes. Is it your Documents folder? Or a Spring 2018 folder?
+ Create a folder for the class called **mejo121**. 
+2. Inside the class folder you just made, create a folder for our first unit, named **unit1**
+3. Inside the unit1 folder, create a folder for files from our first class named **class1**.
+4. Practice moving your files into folders. Find that index.html file that we made in the last class together. Move that file into the **class1** folder.
+5. Let's keep up our new system. Go back to the **unit1** folder, and inside there, make a **class2** folder. So organized!
 
-On our computer's hard drives, we have just created a folder structure to organize our files, so it's easier for us to find them in the future. In just a few minutes, we have established a version control system (i.e. class1, class2, etc.) where we can keep track of our project files by day.
+On our computer's hard drives, we have just created a folder structure to organize our files, so it's easier for us to find them in the future. In just a few minutes, we have established a version control system (i.e. class1, class2, etc.) where we can keep track of our project files by day. Continue to organize your projects like from this class onward... 
 
 >PSA: Back up your files - either on the cloud (Box, Google Drive, Dropbox), or on an external hard drive.
 
 ## Lecture: Intro to HTML
 
-A question: What is the difference between:
+We start with a comparison. What is the difference between these two documents:
 
 * [Document A](https://drive.google.com/open?id=1QqncBXK3NFrrzDL5ZkWQWthhFyZj907v)
 * [Document B](https://drive.google.com/open?id=19DkDqPuucIr-3ASclmPU210rr8d4Y4im)
 
-Unstructured content:
+One is an example of unstructured content:
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/unit1-unstructured.png?raw=true" alt="unstructured">
 
-Structured content: 
+And the other demonstrates structured content: 
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/unit1-structured.png?raw=true" alt="structured">
 
-**HTML**, or hypertext markup lanugage, allows us to give structure to our documents. That's the *markup* part of its name means. Another imporant part of the name is *hypertext*. Hypertext means that we can create *hyperlinks*, or connect two files together. Nowadays, we just call them links. Links are the very foundation of the web! 
+**HTML**, or hypertext markup lanugage, allows us to add structured information to organize our documents. We can use the language of HTML (tags) to "mark up" our documents, adding an additional layers of meaningful information. For example, consider a hyperlink: 
 
-[Read more about HTML and its history here](https://en.wikipedia.org/wiki/HTML).
+A link is really two pieces of information: 
 
-What is a link? A link is really two things:
+1. Information about the location of the file or page you are linking to, i.e. the destination
+2. Information about how to label the interface for the user, i.e. what does the link text say? 
 
-1. Information about *where the destination of the link is*
-2. Information about how to present the link - as text, a button, an image, etc.
+Here is the HTML tag to create a link to the website <a href="http://www.unc.edu">unc.edu</a>a> that reads "Go to UNC homepage".
 
-Here is the HTML tag to create a link to the website <a href="http://www.unc.edu">unc.edu</a>a> that reads "Click on me".
-
-	<a href="http://www.unc.edu">Click on me</a>
+	<a href="http://www.unc.edu">Go to UNC homepage</a>
 
 Here is another version of that same link, but this link will open in a *new* tab! 
 
-	<a href="http://www.unc.edu" target="_blank">Click on me</a>
+	<a href="http://www.unc.edu" target="_blank">Go to UNC homepage</a>
 
 
-These are called HTML anchor tags. Read more about [anchor tags here](https://www.w3schools.com/tags/tag_a.asp).
+Read more about hyperlinks, or anchor tags [here](https://www.w3schools.com/tags/tag_a.asp).
+
+Read more about HTML and its history [here](https://en.wikipedia.org/wiki/HTML).
 
 
-## Activity: First real HTML page
+## Activity: First complete HTML page
 
-Let's start to build our first real HTML page:
+Follow these instructions to build our first complete HTML page. 
 
-1. Open up Atom, and go to File > New File.
+1. Open up Atom, and create a new file by going to to File > New File.
 2. First, save your file. Go to File > Save and navigate to the class2 folder that we made earlier. Name your file *index.html* and click save.
 3. Copy this code into your file.
 
@@ -85,15 +86,15 @@ Let's start to build our first real HTML page:
 			</html>
 
 4. Use the Chrome browser to open your index.html file and check your progress locally. What do you see?
-5. Back in Atom, immediately after the opening <body> tag, paste this header content. *Save your file* using the keyboard shortcut command + S (control + S on PC)
-
+5. Back in Atom, immediately after the opening `<body>` tag, paste this header content. 
 			<header>
 				<h1>About Roy Williams</h1>
 				<h2>Get to know a little bit about Roy</h2>
 			</header>
 
-5. Go back to Chrome and refresh your page. Now what do you see?
-6. Back in Atom, paste the following code underneath your closing </header> tag.
+6. This is a good time to *save your file*. Practice saving using the keyboard shortcut command + S (control + S on PC)
+7. Go back to Chrome and refresh your page. Now what do you see?
+8. Back in Atom, paste the following code underneath your closing `</header>` tag.
 
 		<section>
 
@@ -105,21 +106,23 @@ Let's start to build our first real HTML page:
 
 		</section>
 
-7. Save your file and check your progress again in Chrome.
+7. Save your file. Check your progress again in Chrome.
 
-8. After the closing </section> tag, paste the following code:
+8. After the closing `</section> `tag, paste the following code:
 
 		<footer>
 			<p>Source: <a href="https://en.wikipedia.org/wiki/Roy_Williams_(coach)">Wikipedia</a>
 
 		</footer>
 
-9. Keep in mind that the last two lines of code in your page should always be:
+9. **Note:** The last two lines of code in your page should **always** be:
 
 		</body>
 		</html>
 
-10. Check the local version of your site in the browser. Practice by uploading this new index.html to your hosting using File Manager (this will replace your Hello World site with your new bio site about Roy.
+10. Use Chrome to check out the local site that you just built. Consider this question: What does HTML add? What information does this page display in the _front-end_, or what the users see in the browser, compared to the information contained in the tags in the _back-end_, or the code you wrote. 
+
+11. Practice using File Manager to upload this new index.html to your hosting space. You should delete or replace the previous Hello World file. That's ok, because you have it saved in yoru class1 folder! 
 
 
 **Conclusion:** Here is the final version of the code:
