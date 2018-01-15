@@ -91,6 +91,7 @@ Here are a few key things to remember about the difference between local and onl
 ## Homework
 
 Confirm domain purchase
+
 * Add your domain name to the class site document (in Sakai > Resources). I should be able to click through these links and see a "Hello World" from each of you!
 
 Install software
@@ -100,6 +101,7 @@ Install software
 * Make sure you have Chrome installed on your computer, and that you have used Chrome to log in to your Godaddy File Manager at least one time before class. Going forward, you should use only Chrome for this class, and make sure you have all of your account passwords handy. 
 
 Get started on HTML: 
+
 * Practice using Atom. Use Atom to open the index.html file we made in class. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager.
 * Complete the HTML Basics lesson from CodeAcademy. Complete all sections in the HTML Basics section, from 1. Why Learn HTML through 13. Images and Links. You can create an account to save your progress, or you can do them in one batch as a guest.
 * Read these articles: "[Getting started with HTML
@@ -107,6 +109,8 @@ Get started on HTML:
 ](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals)"
 * If interactive lessons aren't clicking for you, check out the [HTML introduction on W3 schools](https://www.w3schools.com/html/default.asp).
 
+Story ideas due 1/29
 
+* Brainstorm ideas for your final project story idea. See Sakai > Resources for more details on the assignment. **Come to next class prepared to share a few ideas.**
 
 
