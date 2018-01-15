@@ -2,27 +2,27 @@
 
 *coming soon*
 
-## Activity: Images for web
+## Activity: Preparing images for web publication
 
-A good principle to know about web design is our responsibility to be conservative with our file sizes. We build our websites for our users, and we want to give them the best possible user experience. One thing that *kills* user experience is slow load times from bulky websites with uncompressed files. The biggest files on your sites will usually be your **image** files. **Project 1 requires you to compress your image files. Here's how to do it**.
+As web designer/developers, it is our responsibility to be conservative with our file sizes. Why? We build our websites for our users, and we want to give them the best possible user experience! One thing that *kills* user experience is slow load times from big bulky websites with uncompressed files. Typically, the biggest files on your sites will be your **image** files. What's the solution? Crop and compress your image files! Here's how:
 
 ### Crop/resize your image dimensions
 
-Images from your cell phone camera are most likely at least 4000 pixels wide. That's way to many pixels! Pixel width and height, or *image dimensions*, are a big contributor to file size. Let's crop / resize our images so we can get only the pixels that we need.
+Images from your cell phone camera are really big, likely at least 4000 pixels wide. That's way too many pixels! We can afford to lose a few, and this will decrease the size of our files. Pixel width and height, or *image dimensions*, are a big contributor to file size. 
 
 You can crop your images using web tools or resize using Photoshop. Here are some good target image sizes.
 
-* Crop/resize pictures that are "big" in your design to 1000px wide.
-* Crop/resize smaller pictures to between 500px and 800px wide.
+> Crop/resize pictures that are "big" in your design to 1000px wide.
+> Crop/resize smaller pictures to between 500px and 800px wide.
 
-Avoid setting the height in the above calculations, and let the software calculate the correct height for you. [Check out this explanationof aspect ratio ](https://en.wikipedia.org/wiki/Aspect_ratio_(image)) to understand the relationship between height and width of images. If you need to calculate your own aspect ratios, [use this aspect ratio calculator](https://andrew.hedges.name/experiments/aspect_ratio/)
+Avoid setting the height in the above calculations, and let the software calculate the correct height for you. [Check out this explanation of aspect ratio ](https://en.wikipedia.org/wiki/Aspect_ratio_(image)) to understand the relationship between height and width of images. If you need to calculate your own aspect ratios, [use this aspect ratio calculator](https://andrew.hedges.name/experiments/aspect_ratio/)
 
 * [Online cropping tools](https://www.google.com/search?q=online+cropping+tool&oq=online+crop&aqs=chrome.1.69i57j0l2j69i61l3.2184j1j7&sourceid=chrome&ie=UTF-8)
 
 
 ### Compress your file size
 
-After you decrease the dimensions (or amount of pixels in your file), you should an image compression tool to strip away all remaining bytes of data, pixel or otherwise, that you don't need for your web image. You can use the web service [tinypng](http://www.tinypng.com) to compress your images, or you can use Photoshop's legacy Save for Web and Devices tool.
+After you decrease the dimensions, you should then use an image compression tool to strip away all remaining bytes of data, pixel or otherwise, that you don't need for your web image. You can use the web service [tinypng](http://www.tinypng.com) to compress your images, or you can use Photoshop's legacy Save for Web and Devices tool.
 
 * [tinypng.com](http://www.tinypng.com)
 
@@ -49,12 +49,9 @@ Now that you've got some solid technical chops, turn your attention to design pr
 * [Typography](https://www.youtube.com/watch?v=sByzHoiYFX0&t=2s)
 * [Color](https://www.youtube.com/watch?v=_2LLXnUdUIc&t=2s&)
 
+Project 1
 
-CSS for Typography: 
-
-* [Sarah Demo: CSS for Type](https://www.youtube.com/watch?v=ql8tC7eQmHg) - A reference for our class demo. This tutorial refers to a different (MEJO187 Project) and uses a different code editor, but should serve as a good refresher.
-
-
+* Continue working on Project 1. Next class, we will work on projects together and answer collective questions. 
 
 
 
