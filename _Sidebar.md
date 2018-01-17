@@ -1,3 +1,5 @@
+[Home](https://github.com/smriazati/121-SPRING18/wiki)
+
 ## Course schedule
 
 **Unit 1: Build an HTML/CSS site from scratch**
