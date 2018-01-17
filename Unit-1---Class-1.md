@@ -107,7 +107,7 @@ Install software
 * Get acquainted with the interface of a Code Editor. Watch the [introduction to Atom video](https://www.youtube.com/watch?v=8DBkNZrDBpE&feature=youtu.be).
 * Make sure you have Chrome installed on your computer, and that you have used Chrome to log in to your Godaddy File Manager at least one time before class. Going forward, you should use only Chrome for this class, and make sure you have all of your account passwords handy. 
 
-Add more the Hello World
+Add more meaningful content to your Hello World site
 * Practice using Atom. Use Atom to open the index.html file we made in class. From the Code Academy tutorials, you should know that our HTML template is not valid or complete. Update the index.html file to be a valid HTML site. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager. 
 
 
