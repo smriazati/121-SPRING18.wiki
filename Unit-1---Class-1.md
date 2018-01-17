@@ -100,14 +100,18 @@ Install software
 * Get acquainted with the interface of a Code Editor. Watch the [introduction to Atom video](https://www.youtube.com/watch?v=8DBkNZrDBpE&feature=youtu.be).
 * Make sure you have Chrome installed on your computer, and that you have used Chrome to log in to your Godaddy File Manager at least one time before class. Going forward, you should use only Chrome for this class, and make sure you have all of your account passwords handy. 
 
-Get started on HTML: 
+Add more the Hello World
+* Practice using Atom. Use Atom to open the index.html file we made in class. From the Code Academy tutorials, you should know that our HTML template is not valid or complete. Update the index.html file to be a valid HTML site. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager. 
 
-* Practice using Atom. Use Atom to open the index.html file we made in class. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager.
+
+Review HTML
+
 * Complete the HTML Basics lesson from CodeAcademy. Complete all sections in the HTML Basics section, from 1. Why Learn HTML through 13. Images and Links. You can create an account to save your progress, or you can do them in one batch as a guest.
-* Read these articles: "[Getting started with HTML
+* Finish these articles: "[Getting started with HTML
 ](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)" & "[HTML text fundamentals
 ](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals)"
 * If interactive lessons aren't clicking for you, check out the [HTML introduction on W3 schools](https://www.w3schools.com/html/default.asp).
+
 
 Story ideas due 1/29
 
