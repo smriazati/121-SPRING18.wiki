@@ -3,19 +3,25 @@ Today we dive right in to lay down some of the core, required technical foundati
 
 ## Lecture: How does the internet work?
 
-[How does the internet work?](https://docs.google.com/presentation/d/1da0eUi7AmWewQZqsiptDO29KaDR8FiKIRxBgVDVr398/edit?usp=sharing)
+In order to make our own personal websites, we need to buy an address online (a domain name) and some server space to hold our website files. Let’s unpack what that means:
+
+[Video lecture: How does the internet work?](https://youtu.be/c4RZUkRVbVA)
+
+[Slides: How does the internet work?](https://docs.google.com/presentation/d/1da0eUi7AmWewQZqsiptDO29KaDR8FiKIRxBgVDVr398/edit?usp=sharing)
 
 Review the slides above for an introduction to web concepts and terminology.
 
-In order to make our own personal websites, we need to buy an address online (a domain name) and some server space to hold our website files.
 
 ## Activity: Purchase domain and hosting from Godaddy
 
-**HEY YOU. STOP RIGHT THERE.** Are you good at following directions? I just want to pause and make sure, because it's important that you follow these specific instructions *carefully*. Doing so will save you from wasting both time (contact support later to correct your mistakes), and $$$ (these instructions show you the *best* deal). So, stop speed reading, and do this carefully.
+**HEY YOU. STOP RIGHT THERE.** Are you good at following directions? I just want to pause and make sure, because it's important that you follow these exact, specific instructions carefully. So, stop speed reading, and follow these instructions carefully. The order of operations here is important. Doing so will save you from wasting both time (contact support later to correct your mistakes), and $$$ (these instructions show you the best deal). 
 
-Here's what we're going to do. First, we will add a web hosting product to the cart. This will enable us to claim a free domain name for 12 months. We will remove some added products, and add private registration to our purchase (it's worth it!). We will fix up our final cart and add in the latest coupon code, courtsey of [retailmenot.com](retailmenot.com). Voila! One year of hosting & domain for about $20.  
 
-If text instructions aren't your thing, here is a [video demo](https://www.youtube.com/watch?v=PIEIOGbjJ0Q&feature=youtu.be) where I walk you through the instructions below.
+First, watch this [video demo: How to set up the correct shopping cart using Godaddy](https://www.youtube.com/watch?v=PIEIOGbjJ0Q&feature=youtu.be)
+
+
+
+As a text reference, here are the specific instructions for each step of the purchasing process: 
 
 1. Go to [godaddy.com](http://www.godaddy.com)
 2. At top menu, click Hosting > Web hosting
@@ -26,9 +32,10 @@ If text instructions aren't your thing, here is a [video demo](https://www.youtu
 7. Change all cart options back to 12 months
 8. Add "Private registration" to your purchase. This will protect your address and phone number from appearing in public databases.
 9. Use this coupon code: **cjcrmn1hos**
-10. Make your purchase.
-11. Check your email for confirmations, and follow instructiosn there to set up your hosting account.
-12. In your browser, navigate to the domain name you purchased. You should see a GoDaddy landing page if you did everything correctly!
+10. **Your shopping cart total should be $20.17.** If it’s not, you have not followed the instructions carefully. Review the instructions again, and refer back to the video demo to determine your error.
+11. Make your purchase.
+12. Check your email for confirmations, and follow instructiosn there to set up your hosting account.
+13. In your browser, navigate to the domain name you purchased. You should see a GoDaddy landing page if you did everything correctly!
 
 Congrats! We have accomplished the first step. We are now the proud renters of some prime online real estate, and it's ours to do pretty much whatever we want with it. Let's build something! 
 
