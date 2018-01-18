@@ -14,14 +14,12 @@ Review the slides above for an introduction to web concepts and terminology.
 
 ## Activity: Purchase domain and hosting from Godaddy
 
-**HEY YOU. STOP RIGHT THERE.** Are you good at following directions? I just want to pause and make sure, because it's important that you follow these exact, specific instructions carefully. So, stop speed reading, and follow these instructions carefully. The order of operations here is important. Doing so will save you from wasting both time (contact support later to correct your mistakes), and $$$ (these instructions show you the best deal). 
+**HEY YOU. STOP RIGHT THERE.** Are you good at following directions? I just want to pause and make sure, because it's important that you follow these exact, specific instructions carefully. The order of operations here is important. Doing so will save you from wasting both time (contact support later to correct your mistakes), and $$$ (these instructions show you the best deal). 
 
 
 First, watch this [video demo: How to set up the correct shopping cart using Godaddy](https://www.youtube.com/watch?v=PIEIOGbjJ0Q&feature=youtu.be)
 
-
-
-As a text reference, here are the specific instructions for each step of the purchasing process: 
+After watching the video, you should follow its instructions to purchase your domain and hosting. As a text reference, here are the specific instructions for each step of the purchasing process: 
 
 1. Go to [godaddy.com](http://www.godaddy.com)
 2. At top menu, click Hosting > Web hosting
@@ -35,13 +33,18 @@ As a text reference, here are the specific instructions for each step of the pur
 10. **Your shopping cart total should be $20.17.** If it’s not, you have not followed the instructions carefully. Review the instructions again, and refer back to the video demo to determine your error.
 11. Make your purchase.
 12. Check your email for confirmations, and follow instructiosn there to set up your hosting account.
-13. In your browser, navigate to the domain name you purchased. You should see a GoDaddy landing page if you did everything correctly!
+13. In your browser, navigate to the domain name you purchased. You should see a "coming soon" Godaddy landing page if you did everything correctly. 
 
-Congrats! We have accomplished the first step. We are now the proud renters of some prime online real estate, and it's ours to do pretty much whatever we want with it. Let's build something! 
+Congratulations to you. You are now the proud renter of some prime online real estate, and it's yours to do pretty much whatever you want with it. Now, let's build something! 
 
 ## Activity: Using the File Manager to publish our Hello World
 
-We've accomplished two big things. We now understand more about how content moves around on the internet, and we are proud owners of a domain name and hosting space. It's time to publish some content of our own. When you publish something online for the first time, developers call this a "[Hello world](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)." 
+So far, we have accomplished two big things. 
+
+1. We now understand more about how content moves around on the internet.
+2. We are proud owners of a domain name and hosting space. 
+
+It's time to publish some content of our own. When you publish something online for the first time, developers call this a "[Hello world](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)." 
 
 ![hello world](https://emojipedia-us.s3.amazonaws.com/thumbs/160/facebook/65/waving-hand-sign_1f44b.png)
 
