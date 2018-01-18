@@ -53,7 +53,7 @@ We've accomplished two big things. We now understand more about how content move
 3. Save the file to your desktop. Name it **index.html**.
 4. Open up the Chrome browser. If you don't have Chrome, use whatever browser you have for now, and download Chrome before next class.
 5. Go to File > Open. Find the the index.html file you just created, select it, and click Open.
-6. Voila! This is the **local** version of your first website. Our next step is to publish our local file online but uploading it to our server space. 
+6. Voila! This is the **local** version of your first website. Our next step is to publish our local file online. We do this by uploading the index.html file to our server space using Godaddy's File Manager.
 
 ### Publish local site online using the Godaddy File Manager
 
