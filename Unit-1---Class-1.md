@@ -62,10 +62,11 @@ It's time to publish some content of our own. When you publish something online 
 
 [How to use Godaddy File Manager](https://docs.google.com/presentation/d/1lIUN8R-Ib3sO588mgmlyueTpEfAcQqJuBO-xg6_fEEs/edit?usp=sharing)
 
-Review the slides above to use the File Manager to publish your Hello World file online. Go to the URL that you purchased, and check that you can see your Hello World statement there. 
+Review the slides for an introduction to the File Manager.
 
-On Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
+For the Hello World exercise, follow the instructions on slides 1 - 13 in order to publish your index.html online. Test that your site is working by navigating to the domain you purchased in a browser. When you're done, on Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
 
+*Note:* Are you seeing a site that says "Coming Soon" with a green arrow, instead of the Hello World site that you built? Refer to Slide 6 of the File Manager presentation. 
 
 
 
