@@ -53,6 +53,7 @@ It's time to publish some content of our own. When you publish something online 
 2. Write the following:
 
 		<h1>Hello world!</h1>
+
 3. Save the file to your desktop. Name it **index.html**.
 4. Open up the Chrome browser. If you don't have Chrome, use whatever browser you have for now, and download Chrome before next class.
 5. Go to File > Open. Find the the index.html file you just created, select it, and click Open.
@@ -66,8 +67,18 @@ Review the slides for an introduction to the File Manager.
 
 For the Hello World exercise, follow the instructions on slides 1 - 13 in order to publish your index.html online. Test that your site is working by navigating to the domain you purchased in a browser. When you're done, on Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
 
+#### Troubleshooting guide
+
 *Note:* Are you seeing a site that says "Coming Soon" with a green arrow, instead of the Hello World site that you built? Refer to Slide 6 of the File Manager presentation. 
 
+**Note:** If you are using TextEdit on a Mac, you might end up with an online version of your site that looks like this:
+
+![text edit bug](https://github.com/smriazati/121-SPRING18/blob/master/images/text%20edit%20bug.png?raw=true)
+
+This is due to TextEdit trying to make a valid HTML file for you. For the purposes of this exercise, there are two ways to fix: 
+
+1. Use Atom instead of Text Edit to author your index.html file. See instructions in the Homework section of the class outline for working with Atom. 
+2. Or, create your index.html file in Text Edit, except in Plain Text mode (Convert it by going to Format > Make Plain Text), then save it as a .txt file to your desktop. Find the file on your desktop, and manually change the extension from .txt to .html. 
 
 
 
