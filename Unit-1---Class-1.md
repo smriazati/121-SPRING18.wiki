@@ -75,10 +75,14 @@ For the Hello World exercise, follow the instructions on slides 1 - 13 in order 
 
 ![text edit bug](https://github.com/smriazati/121-SPRING18/blob/master/images/text%20edit%20bug.png?raw=true)
 
-This is due to TextEdit trying to make a valid HTML file for you. For the purposes of this exercise, there are two ways to fix: 
+Instead of this:
 
-1. Use Atom instead of Text Edit to author your index.html file. See instructions in the Homework section of the class outline for working with Atom. 
-2. Or, create your index.html file in Text Edit, except in Plain Text mode (Convert it by going to Format > Make Plain Text), then save it as a .txt file to your desktop. Find the file on your desktop, and manually change the extension from .txt to .html. 
+![correct HW](https://github.com/smriazati/121-SPRING18/blob/master/images/helloworld.png?raw=true)
+
+This is little bug from TextEdit trying to make a valid HTML file for you. For the purposes of this exercise, there are two ways to fix: 
+
+1. Use Atom instead of Text Edit to author your index.html file. See instructions in the Homework section below for instructions for working with Atom. 
+2. Or, re-create your index.html file in Text Edit in Plain Text mode (Convert it by going to Format > Make Plain Text), then save it as a .txt file to your desktop. Find the file on your desktop, and manually change the extension from .txt to .html. 
 
 
 
