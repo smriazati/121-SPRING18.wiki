@@ -31,11 +31,10 @@ After watching the video, you should follow its instructions to purchase your do
 8. Add "Private registration" to your purchase. This will protect your address and phone number from appearing in public databases.
 9. Use this coupon code: **cjcrmn1hos**
 10. **Your shopping cart total should be $20.17.** If it’s not, you have not followed the instructions carefully. Review the instructions again, and refer back to the video demo to determine your error.
-11. Make your purchase.
-12. Check your email for confirmations, and follow instructiosn there to set up your hosting account.
-13. In your browser, navigate to the domain name you purchased. You should see a "coming soon" Godaddy landing page if you did everything correctly. 
-
-Congratulations to you. You are now the proud renter of some prime online real estate, and it's yours to do pretty much whatever you want with it. Now, let's build something! 
+11. If you have see the right total, then make your purchase.
+12. Check your email for confirmations, and follow instructions there to set up your hosting account and connect it to the domain you just purchased.
+13. After completing the Godaddy set up, check that everything works properly. In your browser, navigate to the domain name you purchased. You should see a placeholder "Coming Soon" landing page if you did everything correctly. 
+14. If you see the placeholder site, congratulations to you! You are now the proud renter of some prime online real estate, and it's yours to do pretty much whatever you want with it. Let's build something! 
 
 ## Activity: Using the File Manager to publish our Hello World
 
@@ -69,7 +68,7 @@ For the Hello World exercise, follow the instructions on slides 1 - 13 in order 
 
 #### Troubleshooting guide
 
-*Note:* Are you seeing a site that says "Coming Soon" with a green arrow, instead of the Hello World site that you built? Refer to Slide 6 of the File Manager presentation. 
+**Note:** Are you seeing a site that says "Coming Soon" with a green arrow, instead of the Hello World site that you built? Refer to **Slide 6** of the File Manager presentation. 
 
 **Note:** If you are using TextEdit on a Mac, you might end up with an online version of your site that looks like this:
 
@@ -102,7 +101,7 @@ When you're coding, keep an eye on the URL bar in your browser:
 Here are a few key things to remember about the difference between local and online sites: 
 
 * **You need to upload your web files to your hosting using File Manager in order for me to see your assignments and grade them**
-* Each time you make a change to your local file, you need to *upload it again* in order to see it online through the WWW. This means that while you are in, you will frequently be replacing outdated versions of your files using File Manager. 
+* Each time you make a change to your local file, you need to *upload it again* in order to see it online through the WWW. This means that while you are actively coding your projects ("in development"), you will frequently be replacing outdated versions of your files using File Manager. 
 * This process will be much less confusing if you keep your files organized by version will help you avoid costly mistakes.
 
 > If you don't see your changes, try using the keyboard shortcut **command + shift + r** (control + shift + r on PC) to "hard reload" the page.
