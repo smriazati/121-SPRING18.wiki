@@ -45,18 +45,18 @@ There are many kinds of **CSS selectors**, but they all do the same thing: they 
 
 2. We can select specific HTML elements by naming them, i.e. adding a class or ID attribute in the HTML, and calling that class or ID in our CSS selector
 
-First, we would add a **class** attribute to our HTML element. 
+First, we would add a **class** attribute to our HTML element. Then, we should decide what to name our class. We can [name it pretty much anything we want](https://www.w3schools.com/css/css_syntax.asp), but it should be semantic and meaningful. In this case, let's call it "biography".
 
 	<p class="biography">Here is a little bit of information about me.</p>
 
-Then, in the CSS, you can construct a class selector using the "."
+Then, in the CSS, you can construct a class selector using with a period ("."):
 
 	.biography {
 		font-family: Helvetica, Arial, sans-serif;
 		font-size: 16px;
 	}
 
-By the way, this does the exact same thing - but more *specifically*:
+By the way, this selector does the exact same thing - but more *specifically*:
  
  	p.biography {
 		font-family: Helvetica, Arial, sans-serif;
@@ -65,9 +65,11 @@ By the way, this does the exact same thing - but more *specifically*:
 
 Read more about [adding classes to your HTML elements here](https://www.w3schools.com/html/html_classes.asp). 
 
+Read more about [selector syntax here](https://www.w3schools.com/css/css_syntax.asp).
+
 ## Activity: A new Roy bio site with CSS
 
-In this activity, we will build a *new* version of the Roy bio site from last class. Let's start with a new HTML page. I will provide starter code that is more structured, and thus easier to apply CSS.
+In this activity, we will build a *new* version of the Roy bio site from last class. We will add a stylesheet to a new HTML template (provided), and we will add an image to our page. 
 
 At this juncture, it becomes extremely important to maintain the digital organization principles we learned in last class. We are now going to build websites that required **multiple files**. All of the files for each website must live within one self-contained project folder. Follow these instructions carefully to set up the right development environment.
 
@@ -82,7 +84,7 @@ At this juncture, it becomes extremely important to maintain the digital organiz
 7. Save this new file as **style.css**.
 8. Look at the sidebar. You should now see two files. Yay! 
 9. In Chrome, go to File > Open and open the index.html file you just made.
-10. Congrats! You have now created the skeleton for the new Roy bio site, and set up your development environment. 
+10. Congrats! You have now created the skeleton for the new Roy bio site, and you have set up your development environment. 
 
 ### Adding an image and plug in our stylesheet
 
@@ -252,6 +254,10 @@ Review and upload
 * Review the code in the provided CSS today and make sure you understand the impact of each rule. Change the rule values and experiment with making your own design changes.
 * Upload the site we made today from your local machine onto your hosting, using File Manager. Note: we made a site with 3 files today (html, css, jpg). To place your new site online, you must upload *all 3 files* with your File Manager. Running into issues? Make sure you spelled all of the file names correctly, you saved all of yoru files, and uploaded the correct versions to your hosting account. Try using the keyboard shortcut command + shift + R (control instead of command on PC) to "hard reload" the page.
 
+More on CSS
+* Work through the [W3 School's modules on CSS](https://www.w3schools.com/css/css_intro.asp). Start with "CSS Intro" and stop after "CSS Inline Block"
+
+
 Introduction to Chrome's Inspect Element Tool
 
 * Review this [video tutorial](https://www.youtube.com/watch?v=9oYhq84ZqaE) and accompanying [text tutorial](http://www.wpbeginner.com/wp-tutorials/basics-of-inspect-element-with-your-wordpress-site/) to learn about Chrome's Inspect Element tool. Note that these tutorials focus on how to use IE for editing Wordpress templates (we'll get there in unit 2), not sites that are built from scratch using HTML and CSS. However, the workflow principles remain relevant, and this is a good head start on building design skills for project 2.
@@ -259,11 +265,3 @@ Introduction to Chrome's Inspect Element Tool
 Get started on Project 1
 
 * Project 1 asks you to create your biography site, with an image, custom CSS and additional HTML elements. You can produce Project 1 by rebuilding an HTML program from scratch, or pulling pieces from the sites we've made in class. Note that to receive an A on this project, you should not literally copy any of the provided code in class, but should use it as a starting point for your own work. 
-
-Check in with me
-
-* Email me a question / update on where you're at. Is a topic still unclear? Is there something we haven't covered that you are interested in?
-
-
-
-
