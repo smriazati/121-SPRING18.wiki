@@ -1,9 +1,15 @@
 ## Review: Local development workflow
 
-1. Work on a well-organized project on local machine. All project files should be contained in one folder.
-2. Test local version in a web browser by using Chrome > File > Open > index.html.
-3. At key junctures, or at the end of each work session, use the File Manager to put your latest site online. 
-4. Test the online version of your site frequently, and on other devices besides your laptop. Make sure everything behaves as expected across devices. 
+> Workflow = ["an orchestrated and repeatable pattern"](https://en.wikipedia.org/wiki/Workflow).  
+
+When you are in "local development", you should follow a local development workflow. A local development workflow is a general term to refer to all of the tasks that fall under the process of building a website. To have good workflow, take the time at the beginning of each development session to set up the right **development environment**, or in our case, a web browser (to look at our HTML site files) and a code editor. 
+
+Here are a few key elements of good workflow: 
+
+1. Always work on a well-organized project on local machine. All project files should be contained in one folder.
+2. Frequently check the local version of your site in your web browser.
+3. At key junctures, or at the end of each work session, use the File Manager to put your latest site files online. 
+4. Test the online version of your site frequently, and check your work on other devices besides your laptop. Make sure everything behaves as expected across devices. 
 
 ## Review: Semantic HTML
 
