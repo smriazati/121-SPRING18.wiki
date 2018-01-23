@@ -224,20 +224,38 @@ At this juncture, it becomes extremely important to maintain the digital organiz
 
 [Grab the complete code files here](https://github.com/smriazati/121-SPRING18/blob/master/templates/roybiosite-finished.zip?raw=true)
 
-### Adding in typography & color rules
+### Demo: CSS for Type & Color
 
-In class, we will do these demos and additional class suggestions as a demo in class.
+Together in class, we will demo the following tasks in CSS, and we will also code suggestions from the class. 
 
 1. Add a Google font
 2. Change font-size and line-height of p, h1, h2 tags
 3. Change the color of all links.
 4. Class ideas! (Make buttons. More fun with links. Color scheme tools.)
 
-Watch this video to review what we cover in class: 
+Watch this video to review the process for putting Google Fonts on your site:  
 
-[Sarah Demo: CSS for Type](https://www.youtube.com/watch?v=ql8tC7eQmHg)*
+[Sarah Demo: CSS for Type](https://www.youtube.com/watch?v=ql8tC7eQmHg)
 
 **Note:** This video tutorial refers to a different project from a different course, and does not use Atom as the code editor. However, the workflow and principles remain the same. 
+
+
+CSS Challenge: 
+
+Make the following design changes to your page. Look up CSS rules and potential values via Google, and lean toward answers from W3 Schools or CSS Tricks.
+
+* Change the base font size on the document to 18px; Hint: use a font-size property with body as a selector.
+* Change the line height of all list items
+* Change the font-weight of the second paragraph to be bold. Hint: use a class.
+* Change the font-family of the document to a typeface of your choosing from  Google Fonts.
+* Make all headings a different typeface.
+* Remove the underline of the link above. The CSS property is text-decoration.
+* Center the page heading
+* Make the background color of the document Carolina blue. The hex code is #56a0d4.
+* Make each of the the header, section and footer each have a different background color 
+* Make the first five words of the first paragraph green. Hint: wrap them in a <span> tag and give it a class.
+
+
 
 ## Summary
 
