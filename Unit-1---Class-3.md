@@ -144,7 +144,7 @@ At this juncture, it becomes extremely important to maintain the digital organiz
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/roy.jpg?raw=true">. 
 
 3. In Chrome, refresh your page and check your progress. What do you see? 
-4. Back in Atom, in our index.html file on line 13, there is something missing. We need to "plug in" that new stylesheet file we made earlier. Change the "href" to say "style.css". 
+4. Back in Atom, in our index.html file on line 13, there is something missing. We need to "plug in" that new stylesheet file we made earlier. Change the value of the "href" attribute to say "style.css". 
 5. Save the changes you just made to style.css, and check out how your site has changed in Chrome. What happened? 
 6. Nothing has changed! Why not? While we have now plugged in a stylesheet to our index.html file, our stylesheet does not contain any CSS rules. Let's change that! Using the Atom sidebar, double click the **style.css** file to open it. Copy/paste the following code into your style.css file, and save the file.
 
