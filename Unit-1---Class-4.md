@@ -24,15 +24,19 @@ As web designer/developers, it is our responsibility to be conservative with our
 
 Images from your cell phone camera are really big, likely at least 4000 pixels wide. That's way too many pixels! We can afford to lose a few, and this will decrease the size of our files. Pixel width and height, or *image dimensions*, are a big contributor to file size. 
 
-You can crop your images using web tools or resize using Photoshop. Here are some good target image sizes.
+You can crop your images using web tools or resize using Photoshop. Here are some general image sizes to target:
 
 > Crop/resize pictures that are "big" in your design to 1000px wide.
+
 > Crop/resize smaller pictures to between 500px and 800px wide.
 
-Avoid setting the height in the above calculations, and let the software calculate the correct height for you. [Check out this explanation of aspect ratio ](https://en.wikipedia.org/wiki/Aspect_ratio_(image)) to understand the relationship between height and width of images. If you need to calculate your own aspect ratios, [use this aspect ratio calculator](https://andrew.hedges.name/experiments/aspect_ratio/)
+When you crop/resize, just set one of the dimensions (i.e. width), and let the software tool calculate the other dimension for you. Every image has an [aspect ratio ](https://en.wikipedia.org/wiki/Aspect_ratio_(image)), which is the the relationship between height and width of images. If you resize an image with the wrong aspect ratio, your image will appear *stretched* or *squished*.
+
+If you need to calculate your own aspect ratios, [use this aspect ratio calculator](https://andrew.hedges.name/experiments/aspect_ratio/).
 
 * [Online cropping tools](https://www.google.com/search?q=online+cropping+tool&oq=online+crop&aqs=chrome.1.69i57j0l2j69i61l3.2184j1j7&sourceid=chrome&ie=UTF-8)
 
+* You can also use Adobe Photoshop to either [crop](https://helpx.adobe.com/photoshop/using/crop-straighten-photos.html) or [resize](https://helpx.adobe.com/photoshop/how-to/image-resizing-basics.html) your images.
 
 ### Compress your file size
 
