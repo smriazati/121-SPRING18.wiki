@@ -54,7 +54,8 @@ Always double check that your image looks correct in your online design. No stre
 
 ## Summary
 
-* Designing in the browser with Inspect Element - this is the key to unlocking CSS!
+* Review CSS for type & color
+* Using the Inspect Element tool to design in the browser
 * Adding images to local site / online sites
 * Cropping and resizing large images
 * Review Atom / publishing workflow as needed
