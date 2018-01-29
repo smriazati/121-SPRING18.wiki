@@ -8,7 +8,7 @@
 * [Class 2: M 1/22](https://github.com/smriazati/121-SPRING18/wiki/Unit-1---Class-2)
 * [Class 3: W 1/24](https://github.com/smriazati/121-SPRING18/wiki/Unit-1---Class-3)
 * [Class 4: M 1/29](https://github.com/smriazati/121-SPRING18/wiki/Unit-1---Class-4) **Story ideas are due today**
-* Class 5: W 1/31
+* Class 5: W 1/31 **In class work session**
 
 Project 1 due 2/2 @ 8am
 
