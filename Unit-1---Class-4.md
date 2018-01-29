@@ -8,10 +8,12 @@ See the Resources section of Sakai for the project description and rubric.
 
 Together in class, we will demo the following tasks in CSS, and we will also code suggestions from the class. We will use Inspect Element to modify the design of the Roy bio site from Class 3. 
 
+If you want to follow along, you can continue to edit the site from your Class 3 folder (the one we made together in the last class session) or you can [download the completed code files here](https://github.com/smriazati/121-SPRING18/blob/master/templates/roybiosite-finished.zip?raw=true). 
+
 * Add a Google font
 * Change font-size and line-height of p, h1, h2 tags
 * Change the color of all links.
-* Class ideas! (Make buttons. More fun with links. Color scheme tools.)
+* Class ideas! (Make buttons. More fun with links. Color scheme tools. More on layout.)
 
 
 ## Activity: Preparing images for web publication
