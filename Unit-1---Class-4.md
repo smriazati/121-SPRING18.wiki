@@ -1,6 +1,18 @@
-## Activity: Inspect element for testing CSS (UNFINISHED)
+## Review: Project 1
 
-*coming soon*
+See the Resources section of Sakai for the project description and rubric. 
+
+**Note:** Follow the "How to Submit" instructions very carefully. You must submit your project with the specific URL: www.yourname.com/project (i.e. www.sarahriazati.com/project1).
+
+## Activity: CSS for Type & Color 
+
+Together in class, we will demo the following tasks in CSS, and we will also code suggestions from the class. We will use Inspect Element to modify the design of the Roy bio site from Class 3. 
+
+* Add a Google font
+* Change font-size and line-height of p, h1, h2 tags
+* Change the color of all links.
+* Class ideas! (Make buttons. More fun with links. Color scheme tools.)
+
 
 ## Activity: Preparing images for web publication
 
