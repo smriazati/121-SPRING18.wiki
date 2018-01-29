@@ -12,8 +12,8 @@ If you want to follow along, you can continue to edit the site from your Class 3
 
 * Add a Google font
 * Change font-size and line-height of p, h1, h2 tags
-* Change the color of all links.
-* Class ideas! (Make buttons. More fun with links. Color scheme tools. More on layout.)
+* Change the color of all links. Or, make some links look like buttons! 
+* Class ideas! (Color scheme tools. More on layout. Etc...)
 
 
 ## Activity: Preparing images for web publication
