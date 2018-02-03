@@ -14,9 +14,9 @@ Project 1 due 2/2 @ 8am
 
 **Unit 2: Use Wordpress to build an online portfolio**
 
-* Class 1: M 2/5
-* Class 2: W 2/7
-* Class 3: M 2/12
+* [Class 1: M 2/5](https://github.com/smriazati/121-SPRING18/wiki/Unit-2---Class-1)
+* [Class 2: W 2/7](https://github.com/smriazati/121-SPRING18/wiki/Unit-2---Class-2)
+* [Class 3: M 2/12](https://github.com/smriazati/121-SPRING18/wiki/Unit-2---Class-3)
 * Class 4: W 2/14
 
 Project 2 due 2/16 @ 8am
