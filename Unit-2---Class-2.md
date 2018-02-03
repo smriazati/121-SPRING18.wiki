@@ -134,7 +134,7 @@ Plan your portfolio:
 
 Read about plugins:
 
-* [Follow the instructions in this demo video](In this tutorial, I go over how to set up Contact Form 7 with Recaptcha for security and Flamingo for backing up your messages: https://www.youtube.com/watch?v=tDB-KLGT1C4) to install a contact form, Contact Form 7. (A contact form is required for Project 2. You are not required to use Contact Form 7 if you don't want to!). 
+* [Follow along with this tutorial on the Contact Form 7 plugin](https://www.youtube.com/watch?v=tDB-KLGT1C4). You will learn how to set up Contact Form 7 with Recaptcha for security and Flamingo for backing up your messages. **Note:** A contact form is required for Project 2. You are not required to use Contact Form 7 if you don't want to! 
 * Research plugin ideas for Project 2. Besides the contact form, you should use an additional plugin for required for Project 2.
 
 
