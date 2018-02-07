@@ -8,16 +8,10 @@ Fix blurry images in Wordpress by paying attention to the display settings of th
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/wp-blurryimages-1.png" width="400px"/>
 
 2. Change the **Size** to "Full Size". 
-<img src="https://github.com/smriazati/121-SPRING18/blob/master/images/wp-blurryimages-2.png" width="600px" />
+<img src="https://github.com/smriazati/121-SPRING18/blob/master/images/wp-blurryimages-2.png" width="400px" />
 
 3. Change the **Link To** to "None". *Note:* If you use a Lightbox plugin, you will need to change this back to "Media".
 
-
-## Video: Defining Information Architecture
-
-How do we find our way around websites?
-
-<img src="http://assets.uxbooth.com/uploads/2015/12/ExplainIA-Poster1-1024x791.gif" alt="defininig IA"/>
 
 ## Lecture: Planning Your Portfolio
 
@@ -62,23 +56,28 @@ Portfolio inspirations:
 * [https://www.corinneandrewsphotography.com/production](https://www.corinneandrewsphotography.com/production)
 
 
-**Use pictures, and make pictures into hyperlinks (hint: use anchor tags)**.
+
+
+
 
 
 ## Lecture: Site mapping and information architecture
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/ia.png" />
 
-What is Information Architecture? Information Architecture (IA) is organizing, structuring, and labeling content in an effective and sustainable way. IA techniques include site mapping, drawing, and for more complex projects, card sorting. [Read more about IA here](https://www.usability.gov/what-and-why/information-architecture.html 
+How do we find our way around websites? Information Architecture (IA) is like the map of information that our users build in their heads. It describes the process of organizing, structuring, and labeling content in an effective and sustainable way. IA techniques include site mapping, drawing, and for more complex projects, card sorting. [Read more about IA here](https://www.usability.gov/what-and-why/information-architecture.html 
 ).
 
-You can draw a site map to plan out your menu.
+What is your portfolio site about? Showing off your work! You should build an information architecture that both guides your user through your work and leaves space for independent exploration. 
 
-**Important UX Principle: Each portfolio project should live on its own page. **
+
+### Example IA structures: 
+
+First, let's establish one principle. On your portfolio site, **every project should live on it's own page.** You should have individual permalinks to each of your projects. 
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/ia-core.png" width="800px"/>
 
-Some sample IA structures: 
+Now, let's explore some different approaches to organizing your projects:
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/ia-1.png" width="800px"/>
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/ia-2.png" width="800px"/>
@@ -91,21 +90,17 @@ If you use categories, you need to build **landing pages**
 
 ## Activity: Applying IA to our portfolios
 
-### Mapping out your site 
+<img src="https://static.pexels.com/photos/531753/pexels-photo-531753.png" width="600px" />
 
-1. Determine the names of the landing pages (LP) you need 
-2. Determine the names of your project pages
-3. Create a page for each of your projects
-4. Add content for each page
+Based on the in-class demo, draw a potential map of your site. Use one of the sample IA structures above, or create your own. Do you need to divide your work into categories, or will you present a single type of project? If you use categories, you will need to create and design landing pages for each category. 
 
-Build your landing pages
+Use your site map drawing to create a list of all the pages you will need to create for your portfolio. For homework, you will start to collect information for each of these pages. 
 
-1. Create a page for each category / Landing Page 
-	* Add thumbnails & hyperlinks for each project. Link these to the project pages using the WYSIWYG’s link tool
-2. Don’t forget to make the images into hyperlinks too! 
-3. Add your links to the primary menu (see below).
+### Tips for Designing Nice Landing Pages
 
-**Don't call your pages "Work 1", "Work 2", "Work 3".** These are just placeholders. Describe your content instead. 
+* Create a page for each category / Landing Page 
+* Add thumbnails **and** hyperlinks for each project. Don’t forget to make the images into hyperlinks too!  
+* In your menu, name your landing page something useful. **Don't call your pages "Work 1", "Work 2", "Work 3".** These are just placeholders. Describe your content instead. 
 
 
 ### Building menus in Wordpress
