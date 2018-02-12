@@ -77,6 +77,20 @@ How do you know what CSS rules to write? First, remember that all the CSS curren
 			font-size: 16px;
 		}
 
+### Demo: Hiding Stuff
+
+You can use the CSS display rule to hide elements of your theme that you don't want to show. 
+
+First, use Inspect Element to determine the **class name** of the element you want to hide. 
+
+Then, use this CSS rule to hide it: 
+
+`    .element-to-hide {
+           display: none;
+     }
+`
+       
+
 
 ## Summary
 
