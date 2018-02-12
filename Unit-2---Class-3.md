@@ -1,8 +1,12 @@
-## Lecture: Plugins
+## Wordpress Plugins
 
-What is a plugin? Plugins are bundled pieces of functionality that are meant to work “out of the box”. Here are some functions a plugin might do: 
+What is a plugin? From the [the Wordpress Codex:](https://codex.wordpress.org/Managing_Plugins)
 
-* Lightbox can make images open bigger, in page overlay
+`Wordpress Plugins are packages of PHP scripts that extend the functionality of WordPress. They offer new additions to your blog that either enhance features that were already available or add otherwise unavailable new features to your site.`
+
+Here are some things a plugin might do: 
+
+* Lightbox effect on images (open bigger overlaid on top of page)
 * Boost security
 * Integrate social media channels
 * Generate lists of related posts
@@ -12,12 +16,15 @@ What is a plugin? Plugins are bundled pieces of functionality that are meant to 
 * Add custom fields
 * Manage a contact form 
 
-[Read more about plugins here](http://www.wpbeginner.com/glossary/plugin/ 
-).
+For a how-to guide for working with plugins, [the Wordpress Codex tells you everything you need to know](https://codex.wordpress.org/Managing_Plugins)
+
+### Security & Plugins
+
+Bad plugins can break your site. **Only install plugins from the Wordpress directory.** Look for plugins that have been updated recently and have lots of downloads.
 
 ### Plugins suggestions
 
-Bad plugins can break your site. **Only install plugins from the Wordpress directory.** Look for plugins that have been updated recently and have lots of downloads.
+For inspiration, check out these plugins that former students have used on their portfolio sites: 
 
 * [Featured Video Plus](https://wordpress.org/plugins/featured-video-plus/)
 * [Instagram Feed](https://wordpress.org/plugins/instagram-feed/)
@@ -31,36 +38,32 @@ Bad plugins can break your site. **Only install plugins from the Wordpress direc
 
 
 
-## Activity: Widgets - Do we need them?
+## Wordpress Widgets
 
-The theme you chose might have come with some widgets. Let's ask ourselves, do our users need to serach? Do they need a category sidebar, if we don't have any categories? Let's discuss and demo in class how to deactivate unneeded widgets. 
+Widgets. Do you need them? The theme you chose might have come with some widgets. You should carefully consider if they are necessary, and deactivate them if they are not.
 
-Check our this article for a refresher on a widget is.(https://codex.wordpress.org/WordPress_Widgets). [Check out this article for a refresher on how to delete them](https://www.inmotionhosting.com/support/edu/wordpress/wordpress-plugins-widgets/add-remove-sidbar-widgets). 
+For example, many themes automatically insert a search function. From a user experience perspective, do you want to permit or encourage your users to search your site? From an interaction design perspective, you will need to test and design all states of your search results. 
+
+Beyond search bars, what about sidebars? Your theme may offer full width page templates, which avoid a sidebar that may distract from your work. 
+
+[Read more about widgets on the Wordpress Codex](https://codex.wordpress.org/WordPress_Widgets). 
+
+[Check out this article for a refresher on how to delete them](https://www.inmotionhosting.com/support/edu/wordpress/wordpress-plugins-widgets/add-remove-sidbar-widgets). 
 
 
-## Activity: Using CSS to modify the theme
+## Customizing Themes with CSS 
 
-Use the Customize menu to save your custom CSS. 
+We can use the Customize menu to write our own CSS and apply it to our page. 
 
-
-1. Access the **Customize** menu here:
+Access the **Customize** menu here:
 
 <img src="https://github.com/smriazati/121-SPRING18/blob/master/images/customize.png" width="800px"/>
 
-2. Choose **Additional CSS** option from the sidebar. This is where you will paste your custom CSS rules.
+In the sidebar, choose **Additional CSS** option (it will be the last option). This is where you will paste your custom CSS rules.
 
-### Making links into Call to Action buttons
+How do you know what CSS rules to write? First, remember that all the CSS currently affecting your site is contained within the theme that you have activated. This means that you can use the browser's Inspect Element tool to determine what rules are doing what, and you can construct your own rules to override the theme. 
 
-What is a Call to Action button? A CTA button asks your user to do a specific action. 
-
-<img src="https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAzSAAAAJDYwYzJlMTBlLThhNjctNDRiZS1iOTM3LTQ1ZGI0NDM1OTNiNg.jpg"/>
-
-More on [making good CTA buttons here](http://www.uxbooth.com/articles/good-call-to-action-buttons/).
-
-We will demo this in class.
-
-### Adding Google Fonts
-
+### Demo: Adding Google Fonts
 
 1. Grab CSS import rule from font specimen from Google Fonts
 	
@@ -79,7 +82,6 @@ We will demo this in class.
 
 * Using plugins
 * Removing unnecessary widgets and sidebars
-* User experience review
 * Using CSS to clean up our sites (custom CSS is required for Project 2!)
 
 ## Homework
