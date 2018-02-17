@@ -39,6 +39,7 @@ For Project 3, you have the option to complete 2 ASFs to complement your final p
 * Unpack strengths and weaknesses of past student projects
 * Give feedback to each other about infographic sketches
 * Continue Illustrator demos
+* Understand the Project 3 requirements
 
 
 ### Homework
