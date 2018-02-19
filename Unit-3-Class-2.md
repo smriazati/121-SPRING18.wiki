@@ -42,7 +42,7 @@ For Project 3, you have the option to complete 2 ASFs to complement your final p
 * Understand the Project 3 requirements
 
 
-### Homework
+## Homework
 
 * Work on Project 3. Start to translate your sketched idea into a design in Illustrator. 
 * Think about "Escaping Flatland" and get inspired by the father of modern information design, Edward Tufte. Read the first chapter of his book Envisioning Information here: https://drive.google.com/file/d/1GjYXuTCt0IJtI0RiuVH2ZTOkXIsEs-Zc/view?usp=drive_web
