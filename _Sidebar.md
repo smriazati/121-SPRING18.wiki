@@ -23,7 +23,7 @@ Project 2 due 2/16 @ 8am
 
 **Unit 3: Design an infographic using Adobe Illustrator**
 
-* Class 1: M 2/19
+* [Class 1: M 2/19](https://github.com/smriazati/121-SPRING18/wiki/Unit-3---Class-1)
 * Class 2: W 2/21
 * Class 3: M 2/26
 * Class 4: W 2/28
