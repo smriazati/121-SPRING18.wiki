@@ -34,7 +34,7 @@ Download the demo file here: https://drive.google.com/open?id=15GiGj0lSU1OYoq7NZ
 
 For Project 3, you have the option to complete 2 ASFs to complement your final project's video & written components **OR** you can create 1 infographic. Email me if you have questions about if your design is an infographic or alternative story form. 
 
-### Summary
+## Summary
 
 * Unpack strengths and weaknesses of past student projects
 * Give feedback to each other about infographic sketches
