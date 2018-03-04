@@ -31,8 +31,8 @@ Project 2 due 4/13 @ 8am
 Project 3 due 4/25 @ 8am
 
 
-** Final Project **
+**Final Project**
 
 * W 4/25: Final Project Work Session
 
-** Final project presentations occur during Mandatory Final Exam Period on Friday, 5/4 from 4 - 7 PM**
+**Final project presentations occur during Mandatory Final Exam Period on Friday, 5/4 from 4 - 7 PM**
