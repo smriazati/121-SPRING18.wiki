@@ -14,19 +14,19 @@ Project 1 due 3/28 @ 8am
 
 **Unit 2: Design an infographic using Adobe Illustrator**
 
-* Class 1: M 3/28
-* Class 2: W 4/2
-* Class 3: M 4/4
-* Class 4: W 4/9 
+* Class 1: W 3/28
+* Class 2: M 4/2
+* Class 3: W 4/4
+* Class 4: M 4/9 
 
 Project 2 due 4/13 @ 8am
 
 **Unit 3: Use Wordpress to build an online portfolio**
 
-* Class 1: M 4/11
-* Class 2: W 4/16
-* Class 3: M 4/18
-* Class 4: W 4/23
+* Class 1: W 4/11
+* Class 2: M 4/16
+* Class 3: W 4/18
+* Class 4: M 4/23
 
 Project 3 due 4/25 @ 8am
 
