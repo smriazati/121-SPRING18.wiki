@@ -48,8 +48,8 @@ It's time to publish some content of our own. When you publish something online 
 ![hello world](https://emojipedia-us.s3.amazonaws.com/thumbs/160/facebook/65/waving-hand-sign_1f44b.png)
 
 ### Make a local site
-1. Open Text Edit (Mac) or Notepad (PC).
-2. Write the following:
+1. Open Text Edit (Mac) or Notepad (PC), and create a new file. Or, if you run into issues, see the Troubleshooting Guide note at the bottom of this section.
+2. Inside your document, write the following:
 
 		<h1>Hello world!</h1>
 
@@ -64,7 +64,9 @@ It's time to publish some content of our own. When you publish something online 
 
 Review the slides for an introduction to the File Manager.
 
-For the Hello World exercise, follow the instructions on slides 1 - 13 in order to publish your index.html online. Test that your site is working by navigating to the domain you purchased in a browser. When you're done, on Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
+For the Hello World exercise, follow the instructions on slides 1 - 13 in order to publish your index.html online. 
+
+Test that your site is working by navigating to the domain you purchased in a browser. When you're done, on Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
 
 #### Troubleshooting guide
 
@@ -117,7 +119,7 @@ Here are a few key things to remember about the difference between local and onl
 
 Confirm domain purchase
 
-* Add your domain name to the class site document (in Sakai > Resources). I should be able to click through these links and see a "Hello World" from each of you!
+* Add your domain name to the Class Site URLs document (See Sakai > Resources). I should be able to click through these links and see a "Hello World" from each of you!
 
 Install software
 
@@ -125,21 +127,20 @@ Install software
 * Get acquainted with the interface of a Code Editor. Watch the [introduction to Atom video](https://www.youtube.com/watch?v=8DBkNZrDBpE&feature=youtu.be).
 * Make sure you have Chrome installed on your computer, and that you have used Chrome to log in to your Godaddy File Manager at least one time before class. Going forward, you should use only Chrome for this class, and make sure you have all of your account passwords handy. 
 
-Add more meaningful content to your Hello World site
-* Practice using Atom. Use Atom to open the index.html file we made in class. From the Code Academy tutorials, you should know that our HTML template is not valid or complete. Update the index.html file to be a valid HTML site. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager. 
+Get started with HTML
 
-
-Review HTML
-
-* Complete the HTML Basics lesson from CodeAcademy. Complete all sections in the HTML Basics section, from 1. Why Learn HTML through 13. Images and Links. You can create an account to save your progress, or you can do them in one batch as a guest.
+* Complete the [HTML Basics lesson from CodeAcademy](https://www.codecademy.com/courses/web-beginner-en-HZA3b/0/1?curriculum_id=50579fb998b470000202dc8b). Complete all sections in the HTML Basics section, from 1. Why Learn HTML through 13. Images and Links. You can create an account to save your progress, or you can do them in one batch as a guest.
 * Finish these articles: "[Getting started with HTML
 ](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)" & "[HTML text fundamentals
 ](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/HTML_text_fundamentals)"
 * If interactive lessons aren't clicking for you, check out the [HTML introduction on W3 schools](https://www.w3schools.com/html/default.asp).
 
 
-Story ideas due 1/29
+Add more meaningful content to your Hello World site
 
-* Brainstorm ideas for your final project story idea. See Sakai > Resources for more details on the assignment. **Come to next class prepared to share a few ideas.**
+* Practice using Atom. Use Atom to open the index.html file we made in class. From the Code Academy tutorials, you should know that our HTML template is not valid or complete. Update the index.html file to be a valid HTML site. Add some of the new tags you learned from the tutorials below. Practice uploading this index.html file into you hosting server using the File Manager. 
+
+
+
 
 
