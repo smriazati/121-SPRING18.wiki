@@ -187,7 +187,8 @@ More HTML
 
 Introduction to CSS
 
-* Prepare for next class by reading these articles about the language of CSS:
+* Complete the [Introduction to CSS Modules on Code Academy](https://www.codecademy.com/courses/web-beginner-en-TlhFi/0/1?curriculum_id=50579fb998b470000202dc8b#), Sections 1 - 26 (all of them).
+* Read these articles about the language of CSS:
 	* [How CSS Works](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/How_CSS_works)
 	* [CSS syntax](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Syntax)
 	* [Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
