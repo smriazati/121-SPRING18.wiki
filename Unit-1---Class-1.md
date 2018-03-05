@@ -47,7 +47,7 @@ It's time to publish some content of our own. When you publish something online 
 
 ![hello world](https://emojipedia-us.s3.amazonaws.com/thumbs/160/facebook/65/waving-hand-sign_1f44b.png)
 
-### Make a local site
+### 1. Make a local site
 1. Open Text Edit (Mac) or Notepad (PC), and create a new file. Or, if you run into issues, see the Troubleshooting Guide note at the bottom of this section.
 2. If you are in Text Edit, convert your document to Plain Text. In the menu, go to Format > Make Plain Text. Inside your document, write the following:
 
@@ -58,15 +58,18 @@ It's time to publish some content of our own. When you publish something online 
 5. Go to File > Open. Find the the index.html file you just created, select it, and click Open.
 6. Voila! This is the **local** version of your first website. Our next step is to publish our local file online. We do this by uploading the index.html file to our server space using Godaddy's File Manager.
 
-### Publish local site online using the Godaddy File Manager
+### 2. Publish local site online using the Godaddy File Manager
 
 [How to use Godaddy File Manager](https://docs.google.com/presentation/d/1lIUN8R-Ib3sO588mgmlyueTpEfAcQqJuBO-xg6_fEEs/edit?usp=sharing)
 
-Review the slides for an introduction to the File Manager.
+**Review the Slides 1 - 13 above** for an introduction to the File Manager, and publish your index.html online. 
 
-For the Hello World exercise, follow the instructions on slides 1 - 13 in order to publish your index.html online. 
 
-Test that your site is working by navigating to the domain you purchased in a browser. When you're done, on Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
+**Is it working?** Test that your site is working by navigating to the domain you purchased in a browser. When you're done, on Sakai > Resources, open the Class Site URLs document and paste your URL next to your name.
+
+
+***
+
 
 #### Troubleshooting guide
 
