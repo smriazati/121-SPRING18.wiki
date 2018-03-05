@@ -49,11 +49,11 @@ It's time to publish some content of our own. When you publish something online 
 
 ### Make a local site
 1. Open Text Edit (Mac) or Notepad (PC), and create a new file. Or, if you run into issues, see the Troubleshooting Guide note at the bottom of this section.
-2. Inside your document, write the following:
+2. If you are in Text Edit, convert your document to Plain Text. In the menu, go to Format > Make Plain Text. Inside your document, write the following:
 
 		<h1>Hello world!</h1>
 
-3. Save the file to your desktop. Name it **index.html**.
+3. Save the file to your desktop. Name it **index.html**. TextEdit will warn you about the file name, and pick "Choose .html". 
 4. Open up the Chrome browser. If you don't have Chrome, use whatever browser you have for now, and download Chrome before next class.
 5. Go to File > Open. Find the the index.html file you just created, select it, and click Open.
 6. Voila! This is the **local** version of your first website. Our next step is to publish our local file online. We do this by uploading the index.html file to our server space using Godaddy's File Manager.
