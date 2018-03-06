@@ -18,6 +18,8 @@ Let's take a moment to organize ourselves. File names below are suggested, and y
 4. Practice moving your files into folders. Find that index.html file that we made in the last class together. Move that file into the **class1** folder.
 5. Let's keep up our new system. Go back to the **unit1** folder, and inside there, make a **class2** folder. So organized!
 
+![organized folder](https://github.com/smriazati/121-SPRING18/blob/master/images/organized-folder.png?raw=true)
+
 On our computer's hard drives, we have just created a folder structure to organize our files, so it's easier for us to find them in the future. In just a few minutes, we have established a version control system (i.e. class1, class2, etc.) where we can keep track of our project files by day. Continue to organize your projects like from this class onward... 
 
 >PSA: Back up your files - either on the cloud (Box, Google Drive, Dropbox), or on an external hard drive.
@@ -51,6 +53,7 @@ Here is another version of that same link, but this link will open in a *new* ta
 
 	<a href="http://www.unc.edu" target="_blank">Go to UNC homepage</a>
 
+> **User Experience Tip:** As the designer, you will decide which links should open in a new tab, and which should not!
 
 Read more about hyperlinks, or anchor tags [here](https://www.w3schools.com/tags/tag_a.asp).
 
@@ -116,14 +119,14 @@ Follow these instructions to build our first complete HTML page.
 
 		</footer>
 
-9. **Note:** The last two lines of code in your page should **always** be:
+9. **Important:** The last two lines of code in your page should **always** be:
 
 		</body>
 		</html>
 
 10. Use Chrome to check out the local site that you just built. Consider this question: What does HTML add? What information does this page display in the _front-end_, or what the users see in the browser, compared to the information contained in the tags in the _back-end_, or the code you wrote. 
 
-11. Practice using File Manager to upload this new index.html to your hosting space. You should delete or replace the previous Hello World file. That's ok, because you have it saved in yoru class1 folder! 
+11. Practice using File Manager to upload this new index.html to your hosting space. You should delete or replace the previous Hello World file. That's ok, because you have it saved in your class1 folder! 
 
 
 **Conclusion:** Here is the final version of the code:
@@ -174,16 +177,16 @@ Follow these instructions to build our first complete HTML page.
 
 ## Homework
 
-Finish today's lesson
-
-* Use the File Manager to upload your new bio site about Roy
-* Add more content and HTML tags to the page we were working on today.  Try adding a bulleted list, some sub-headlines and additional links. Independently research more information about HTML, and practice using search engines to look up reference information about HTML tags and syntax rules. 
+Start working on Project 1
+ 
+* Start to build your own valid HTML page for project 1. See the project description on Sakai for required elements. You may use the Roy Williams site from today's class as a template or starting point for your project, however...
+* ... Add more content and HTML tags beyond what we have covered in class so far.  Try adding a bulleted list, some sub-headlines and additional links. Independently research more information about HTML, and practice using search engines to look up reference information about HTML tags and syntax rules. 
 
 More HTML
 
 * Read this article about [Semantic HTML](https://internetingishard.com/html-and-css/semantic-html)
 * Finish HTML intro on Code Academy. Review the articles assigned in last class.
-* If you are feeling behind on HTML, refer to relevant videos in the Lynda.com HTML Essential Training videos. 
+* If you are feeling behind on HTML, you might refer to relevant videos in the Lynda.com HTML Essential Training videos. 
 
 Introduction to CSS
 
@@ -192,6 +195,12 @@ Introduction to CSS
 	* [How CSS Works](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/How_CSS_works)
 	* [CSS syntax](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Syntax)
 	* [Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
+
+CSS Challenge! 
+* Try to create your own *external* style sheet and link it to the biographical HTML page you are building. First, create the file locally using Atom, and save it as style.css inside your site's folder. Write the appropriate HTML to link your external style sheet to the HTML page you are building (index.html). Try adding CSS styles to your style.css file - you might change colors, add borders, . Use the internet to look up CSS properties and see what they do. [W3 Schools](https://www.w3schools.com/css/) and [CSS Tricks](https://css-tricks.com/almanac/) are some good resources. After you finish working locally, practice uploading your new style.css & index.html files to your hosting using the File Manager. 
+
+**Not seeing updates to your online site?** Try *hard reloading* the browser using the keyboard shortcut command + shift + R (ctrl+shift+R on PC!)
+
 
 
 
