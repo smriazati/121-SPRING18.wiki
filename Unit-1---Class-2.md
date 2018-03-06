@@ -177,18 +177,18 @@ Follow these instructions to build our first complete HTML page.
 
 ## Homework
 
-Start working on Project 1
+### Start working on Project 1
  
 * Start to build your own valid HTML page for project 1. See the project description on Sakai for required elements. You may use the Roy Williams site from today's class as a template or starting point for your project, however...
 * ... Add more content and HTML tags beyond what we have covered in class so far.  Try adding a bulleted list, some sub-headlines and additional links. Independently research more information about HTML, and practice using search engines to look up reference information about HTML tags and syntax rules. 
 
-More HTML
+### More HTML
 
 * Read this article about [Semantic HTML](https://internetingishard.com/html-and-css/semantic-html)
 * Finish HTML intro on Code Academy. Review the articles assigned in last class.
 * If you are feeling behind on HTML, you might refer to relevant videos in the Lynda.com HTML Essential Training videos. 
 
-Introduction to CSS
+### Introduction to CSS
 
 * Complete the [Introduction to CSS Modules on Code Academy](https://www.codecademy.com/courses/web-beginner-en-TlhFi/0/1?curriculum_id=50579fb998b470000202dc8b#), Sections 1 - 26 (all of them).
 * Read these articles about the language of CSS:
@@ -196,7 +196,7 @@ Introduction to CSS
 	* [CSS syntax](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Syntax)
 	* [Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
 
-CSS Challenge! 
+### CSS Challenge! 
 
 Try to create your own *external* style sheet and link it to the biographical HTML page you are building.
 
