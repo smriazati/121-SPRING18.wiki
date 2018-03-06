@@ -197,7 +197,24 @@ Introduction to CSS
 	* [Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
 
 CSS Challenge! 
-* Try to create your own *external* style sheet and link it to the biographical HTML page you are building. First, create the file locally using Atom, and save it as style.css inside your site's folder. Write the appropriate HTML to link your external style sheet to the HTML page you are building (index.html). Try adding CSS styles to your style.css file - you might change colors, add borders, . Use the internet to look up CSS properties and see what they do. [W3 Schools](https://www.w3schools.com/css/) and [CSS Tricks](https://css-tricks.com/almanac/) are some good resources. After you finish working locally, practice uploading your new style.css & index.html files to your hosting using the File Manager. 
+
+Try to create your own *external* style sheet and link it to the biographical HTML page you are building.
+
+First, create the file locally using Atom, and save it as style.css inside your site's folder. Write the appropriate HTML to link your external style sheet to the HTML page you are building (index.html). Try adding CSS styles to your style.css file to change the following: 
+
+* Change the base font size of the whole document to 18px 
+* Add a list to your HTML. Change the line height of all list items. 
+* Change the font-weight of any single paragraph to be bold. (Hint: use a class)
+* Change the font-family of the document to a sans-serif typeface
+* Add several headings (`<h1>,<h2>,<h3>`, etc.) to your HTML document. Change the font-family of the headings to a serif typeface. 
+* Add a link to your HTML document. Use CSS to remove the underline of the link (Hint: the CSS property is text-decoration)
+* Center the headings! 
+* Change the background color of the document using a Hex code. Use [](https://htmlcolorcodes.com/color-picker/) to find a hex code you like! 
+* Add `<header>, <section> and <footer>` around your HTML content. Use CSS to make each of the the header, section and footer have a different background color.
+
+Tips - Use the internet to look up additional CSS properties and see what they do. [W3 Schools](https://www.w3schools.com/css/) and [CSS Tricks](https://css-tricks.com/almanac/) are some good resources. 
+
+**The last step:** After you finish working locally, practice uploading your new style.css & index.html files to your hosting using the File Manager. 
 
 **Not seeing updates to your online site?** Try *hard reloading* the browser using the keyboard shortcut command + shift + R (ctrl+shift+R on PC!)
 
