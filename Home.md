@@ -26,6 +26,7 @@ Your site isn't working. What to do? Panic? No! Take a deep breath. You can fix 
 2. Refer back to class lectures and to your notes. Identify some of the likely causes of your problem. 
 * Could it be a typo or formatting error in your code? If so, check the color highlighting in Atom to see if anything looks off. 
 * Is your live site not seeing a media file? Did you upload it to your server, and did you use the right file path to link to it? 
+* Are all of your file names spelled in lower case, without spaces?
 * Did you reload the browser cache (command + shift + R)? 
 3. Still not working? It's time for some Google research. Take the problem you wrote down in #1, and type it into Google. Read the results and attempt to fix your problem. **Do not do this for more than 30 minutes.**
 4. After 30 minutes if you're still not getting there, it's time to email your professor. Here's what you need to include:
