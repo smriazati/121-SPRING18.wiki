@@ -272,9 +272,9 @@ Review and upload
 * Review the code in the provided CSS today and make sure you understand the impact of each rule. Change the rule values and experiment with making your own design changes.
 * Upload the site we made today from your local machine onto your hosting, using File Manager. Note: we made a site with 3 files today (html, css, jpg). To place your new site online, you must upload *all 3 files* with your File Manager. Running into issues? Make sure you spelled all of the file names correctly, you saved all of yoru files, and uploaded the correct versions to your hosting account. Try using the keyboard shortcut command + shift + R (control instead of command on PC) to "hard reload" the page.
 
-More on CSS
-* Work through the [W3 School's modules on CSS](https://www.w3schools.com/css/css_intro.asp). Start with "CSS Intro" and stop after "CSS Inline Block"
-
+Finish CSS Tutorials
+* Make sure you have finished the previously assigned Code Academy lessons on CSS
+* Augment your understanding of CSS with additional tutorials - work through the [W3 School's modules on CSS](https://www.w3schools.com/css/css_intro.asp). I recommend you start with "CSS Intro" and stop after "CSS Inline Block".
 
 Introduction to Chrome's Inspect Element Tool
 
