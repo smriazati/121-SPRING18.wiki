@@ -2,7 +2,14 @@
 
 > Workflow = ["an orchestrated and repeatable pattern"](https://en.wikipedia.org/wiki/Workflow).  
 
-When you are in "local development", you should follow a local development workflow. A local development workflow is a general term to refer to all of the tasks that fall under the process of building a website. To have good workflow, take the time at the beginning of each development session to set up the right **development environment**, or in our case, a web browser (to look at our HTML site files) and a code editor. 
+When you are in "local development", you should follow a local development workflow. A local development workflow is a general term to refer to all of the tasks that fall under the process of building a website. To have good workflow, take the time at the beginning of each development session to set up the right **development environment**. 
+
+Our **development environment** requires a few elements:
+
+* A web browser (to look at our local site, compress images, look up tags, etc.)
+* A code editor (Atom)
+* A local file manager (Finder or File Explorer)
+* Godaddy File Manager (to upload files to our online site) 
 
 Here are a few key elements of good workflow: 
 
