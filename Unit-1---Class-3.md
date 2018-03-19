@@ -148,12 +148,10 @@ At this juncture, it becomes extremely important to maintain the digital organiz
 5. Save the changes you just made to style.css, and check out how your site has changed in Chrome. What happened? 
 6. Nothing has changed! Why not? While we have now plugged in a stylesheet to our index.html file, our stylesheet does not contain any CSS rules. Let's change that! Using the Atom sidebar, double click the **style.css** file to open it. Copy/paste the following code into your style.css file, and save the file.
 
-		@import url('https://fonts.googleapis.com/css?family=Open+Sans|Roboto');
 
 		body {
 			background: #eaeaea;
 			font-size: 16px;
-			font-family: 'Open Sans', sans-serif;
 			width: 100%;
 		}
 
@@ -164,10 +162,6 @@ At this juncture, it becomes extremely important to maintain the digital organiz
 
 		a:hover {
 			text-decoration: underline;
-		}
-
-		h1, h2 {
-			font-family: 'Roboto', sans-serif;
 		}
 
 		h1 {
