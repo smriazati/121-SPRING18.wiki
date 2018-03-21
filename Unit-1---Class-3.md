@@ -8,7 +8,7 @@ Our **development environment** requires a few elements:
 
 * A web browser (to look at our local site, compress images, look up tags, etc.)
 * A code editor (Atom)
-* A local file manager (Finder or File Explorer)Change the value of the "href" attribute to say "style.css".
+* A local file manager (Finder or File Explorer)
 * Godaddy File Manager (to upload files to our online site) 
 
 Here are a few key elements of good workflow: 
