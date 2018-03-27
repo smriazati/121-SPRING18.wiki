@@ -70,7 +70,14 @@ Download the demo file here: https://drive.google.com/open?id=1a3kWJhGtgMIi1WLBD
 
 ## Homework 
 
+** Due Friday, 3/30 by 12pm: **Send me an email with the following information: 
+* 2 sentence description of your story idea
+* 2 sentence description of your infographic story. Be sure to tell me which _type_ of infographic will you make.
+* 2-3 sketches of _different_ layout ideas for your infographic
+* Your research plan - i.e. what sources will you use, what data will you look for? Be specific. 
+
+Additionally, you should... 
+
 * Begin conducting research and pulling data & materials for your infographic
-* Draw two to three sketches of different layout or types of infographics. try to use use real data / content.  research infographic. Be prepared to share these sketches in class on Wednesday. 
 * Open Illustrator again on your own time, and practice! Look up online tutorials (video or text) for new tools as you need them.
 
