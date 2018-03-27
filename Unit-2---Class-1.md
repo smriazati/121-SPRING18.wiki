@@ -70,7 +70,7 @@ Download the demo file here: https://drive.google.com/open?id=1a3kWJhGtgMIi1WLBD
 
 ## Homework 
 
-** Due Friday, 3/30 by 12pm: **Send me an email with the following information: 
+**Due Friday, 3/30 by 12pm:** Send me an email with the following information: 
 * 2 sentence description of your story idea
 * 2 sentence description of your infographic story. Be sure to tell me which _type_ of infographic will you make.
 * 2-3 sketches of _different_ layout ideas for your infographic
