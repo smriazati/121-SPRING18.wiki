@@ -1,7 +1,6 @@
 ![](https://pbs.twimg.com/media/DUzXx-xX0AAF0fP?format=jpg)
 
 ## What is an infographic? 
-a
 > An infographic is a story put in visual form. 
 
 Let's each study some infographics. In small groups of two or three, pick **two** infographics from the links below. Discuss the following questions: 
@@ -34,7 +33,6 @@ Every infographic should:
 * Have an introductory/summary statement that sets up the graphic
 * Be sized appropriately 
 * Tell a story! 
-
 
 
 ## Preparing a research plan
