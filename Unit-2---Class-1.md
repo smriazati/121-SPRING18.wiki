@@ -1,4 +1,5 @@
 ![](https://pbs.twimg.com/media/DUzXx-xX0AAF0fP?format=jpg)
+![](https://github.com/smriazati/121-SPRING18/blob/master/images/infographic2.jpg?raw=true)
 
 ## What is an infographic? 
 > An infographic is a story put in visual form. 
