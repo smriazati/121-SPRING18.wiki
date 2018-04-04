@@ -5,9 +5,12 @@ We will look at examples of past student infographic designs, and discuss streng
 See Sakai > Resources > Design Class Presentations > Past Student Infographic Samples. 
 
 
+## Illustrator Demos 
+
 ### Part 3 - Illustrating with the pen tool, brushes & live trace
 
 Download the demo file here: https://drive.google.com/open?id=15GiGj0lSU1OYoq7NZ3BmFufrSxt0cnWF
+
 
 ## Activity: Peer review
 
