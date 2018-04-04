@@ -2,10 +2,6 @@
 
 We will look at examples of past student infographic designs, and discuss strengths and weaknesses.
 
-## Activity: Peer review
-
-In small groups, share your 2-3 sketches and give each other feedback. Is the goal of the infographic clear? Does the title & introductory sentence make sense? Does the graphic have a dominant element and good flow? What color schemes and illustration styles make sense?
-
 
 ## Continue Illustrator demo
 
@@ -13,11 +9,10 @@ In small groups, share your 2-3 sketches and give each other feedback. Is the go
 
 Download the demo file here: https://drive.google.com/open?id=1a3kWJhGtgMIi1WLBDf-8DHm6QFeY28tg
 
-### Part 3 - Illustrating with the pen tool, brushes & live trace
 
-Download the demo file here: https://drive.google.com/open?id=15GiGj0lSU1OYoq7NZ3BmFufrSxt0cnWF
+## Review Project 3 Assignment
 
-## Project 3 Expectations
+Project 3 Expectations: 
 
 * Quality of research: Are the sources and information used reputable and accurate?
 * Quality of writing: Is the text used succinct and does it contribute to a user’s understanding of the material?
@@ -26,7 +21,7 @@ Download the demo file here: https://drive.google.com/open?id=15GiGj0lSU1OYoq7NZ
 * Flow: Does the order of information make sense for the material?
 * Attribution: is information cited? Are any graphics used cited?
 
-
+Project description and rubric are available on Sakai > Resources > Design Class Assignments. 
 
 ### A note on Alternative Story Forms 
 
@@ -36,8 +31,6 @@ For Project 3, you have the option to complete 2 ASFs to complement your final p
 
 ## Summary
 
-* Unpack strengths and weaknesses of past student projects
-* Give feedback to each other about infographic sketches
 * Continue Illustrator demos
 * Understand the Project 3 requirements
 
