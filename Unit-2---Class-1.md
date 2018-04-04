@@ -1,10 +1,11 @@
-![](https://pbs.twimg.com/media/DUzXx-xX0AAF0fP?format=jpg)
-![](https://github.com/smriazati/121-SPRING18/blob/master/images/infographic2.jpg?raw=true)
-
 ## What is an infographic? 
 > An infographic is a story put in visual form. 
 
-Let's each study some infographics. In small groups of two or three, pick **two** infographics from the links below. Discuss the following questions: 
+![](https://pbs.twimg.com/media/DUzXx-xX0AAF0fP?format=jpg)
+![](https://github.com/smriazati/121-SPRING18/blob/master/images/infographic2.jpg?raw=true)
+
+
+Let's each study some infographics. In small groups of two or three, pick **two** infographics from the links below, or analyze infographics on display in the hallway outside of our classroom. Discuss the following questions: 
 
 * What type of infographic is this (timeline, comparison, map, Q&A, etc...)?
 * What is the story of this graphic? 
@@ -76,6 +77,8 @@ Download the demo file here: https://drive.google.com/open?id=1a3kWJhGtgMIi1WLBD
 * 2 sentence description of your infographic story. Be sure to tell me which _type_ of infographic will you make.
 * 2-3 sketches of _different_ layout ideas for your infographic
 * Your research plan - i.e. what sources will you use, what data will you look for? Be specific. 
+
+* Review the **types of infographics** presentation: https://drive.google.com/file/d/0B_mmmDlVuFcgRE94NmpQZzNlbEU/view
 
 Additionally, you should... 
 
