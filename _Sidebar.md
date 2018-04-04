@@ -16,8 +16,8 @@ Project 1 due 3/28 @ 8am
 
 * [Class 1: W 3/28](https://github.com/smriazati/121-SPRING18/wiki/Unit-2---Class-1)
 * [Class 2: M 4/2](https://github.com/smriazati/121-SPRING18/wiki/Unit-2-Class-2)
-* Class 3: W 4/4
-* Class 4: M 4/9 
+* [Class 3: W 4/4](https://github.com/smriazati/121-SPRING18/wiki/Unit-2---Class-3)
+* Class 4: M 4/9 - **In-class work session **
 
 Project 2 due 4/13 @ 8am
 
