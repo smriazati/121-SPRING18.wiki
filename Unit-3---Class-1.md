@@ -90,7 +90,7 @@ Review
 Research Themes
 
 * [Do some research about how to pick a good Wordpress theme](https://www.google.com/search?q=picking+the+best+wordpress+theme+for+my+portfolio+site&oq=picking+the+best+wordpress+theme+for+my+portfolio+site&aqs=chrome..69i57.8184j1j7&sourceid=chrome&ie=UTF-8) 
-* Browse the Wordpress theme library (Dashboard > Appearance > Themes)and do some independent research to find a theme you like. Try out a few themes in preview mode.  
+* Browse the Wordpress theme library (Dashboard > Appearance > Themes)and do some independent research to find a theme you like. Try out a few themes in preview mode. **Come to class on Monday with (3) three themes installed on your site that you might want to use for your portfolio project.**
 
 Wordpress Challenges
 
