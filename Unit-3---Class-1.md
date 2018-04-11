@@ -14,7 +14,7 @@ WordPress is an open-source [content management system](https://en.wikipedia.org
 
 Let's install Wordpress on the primary domain of our sites. This will be where we make our portfolio sites (i.e. yourname.com). 
 
-Follow this [step-by-step guide to install Wordpress](https://docs.google.com/presentation/d/1H4B-ViBiHMKwB4UstW3eQQkL3FJTOAPpJ5lnS5KsJkI/edit?usp=sharing). **Make sure to follow the instructions carefully, and save your login information in safe place.**
+Follow this [step-by-step guide to install Wordpress](https://drive.google.com/open?id=1g5Q4h9w6UtRP8xSgdf0Zo73KC0nfT0yz). **Make sure to follow the instructions carefully, and save your login information in safe place.**
 
 
 ## Lecture: Wordpress pages v. posts
